@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: voxel-queue
+    name: alert-review-queue
     runtime: node
     plan: free
     buildCommand: npm run build

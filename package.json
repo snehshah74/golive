@@ -1,3 +1,3 @@
-{ "name": "voxel-queue", "version": "1.0.0", "private": true, "description": "Alert review queue: accept or reject camera alerts and watch the confidence threshold tune itself, with an agent.",
+{ "name": "alert-review-queue", "version": "1.0.0", "private": true, "description": "Alert review queue: accept or reject camera alerts and watch the confidence threshold tune itself, with an agent.",
   "scripts": { "build": "node build-pages.js", "test": "node test/run.js && node test/agent.js", "start": "node build-pages.js && node server.js" },
   "engines": { "node": ">=18" } }

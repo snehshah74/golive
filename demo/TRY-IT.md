@@ -1,6 +1,6 @@
-# Try it: Alert review queue (Voxel)
+# Try it: Alert review queue
 
-Live page: https://voxel-golive.snehshah74.workers.dev
+Live page: the address of your deployed Worker
 
 Demo file: alerts-demo.csv
 
