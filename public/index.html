@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alert review queue</title>
+<style>
+@font-face{font-family:Hanken;src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Hanken;src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Hanken;src:url(fonts/hanken-grotesk-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+:root{--bg:#0D0F12;--s1:#14171B;--s2:#1B1F24;--s3:#242930;--line:rgba(255,255,255,.08);--tx:#E8EBEF;--tx2:#A0A8B2;--tx3:#6E7782;--box:#F1B93F;--ok:#52C48C;--no:#E86A58;--ui:Hanken,system-ui,sans-serif;--mono:JBM,ui-monospace,monospace}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:var(--tx);font:400 16px/1.5 var(--ui);background:var(--bg);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--box);outline-offset:2px}
+.top{display:flex;align-items:center;gap:16px;padding:12px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}.logo{font-weight:700;font-size:18px;letter-spacing:-.01em}.logo i{display:inline-block;width:10px;height:10px;border:2px solid var(--box);margin-right:8px;vertical-align:-1px}
+.top .sp{flex:1}.m{font-family:var(--mono);font-size:13px;color:var(--tx2)}.m b{color:var(--tx);font-weight:500}
+.wrap{max-width:1440px;margin:0 auto;padding:20px 24px 48px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px}
+@media(max-width:600px){.impact .arrow{display:none}}
+@media(max-width:980px){.wrap{grid-template-columns:1fr;padding:16px}}
+.impact{grid-column:1/-1;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;padding:4px 0 8px}.impact .big{font-size:30px;font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.impact .arrow{color:var(--tx3);font-size:22px}.impact .l{color:var(--tx2);font-size:14px}.impact .g{color:var(--ok)}
+.viewer{background:var(--s1);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.screen{position:relative;aspect-ratio:16/9;background:#07090B}.screen svg{display:block;width:100%;height:100%}
+.hud{position:absolute;left:12px;top:10px;font:500 13px var(--mono);color:#E8EBEF;text-shadow:0 1px 2px #000;display:flex;gap:12px;flex-wrap:wrap}.hud .rec{color:var(--no)}
+.hud2{position:absolute;right:12px;bottom:10px;font:400 12px var(--mono);color:#C5CBD3;text-shadow:0 1px 2px #000}
+.tag{position:absolute;font:500 12px var(--mono);background:var(--box);color:#14110A;padding:1px 6px;white-space:nowrap;transform:translateY(-100%)}
+.box{position:absolute;border:2px solid var(--box);box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.actions{display:flex;gap:10px;padding:12px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line)}
+.act{height:48px;padding:0 20px;border-radius:8px;border:1px solid var(--line);background:var(--s2);font-weight:500;display:inline-flex;align-items:center;gap:10px}
+.act kbd{font:500 12px var(--mono);background:var(--s3);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:1px 7px;color:var(--tx2)}
+.act.ok{background:#173528;border-color:#2A6A4B;color:#B9F0D5}.act.no{background:#3A1E1B;border-color:#7A3A32;color:#F8C6BF}.act:hover{filter:brightness(1.15)}
+.act.q{height:40px;padding:0 14px;color:var(--tx2);font-weight:400}
+.fact{padding:0 12px 12px;color:var(--tx2);font-size:14.5px;min-height:44px}.fact b{color:var(--tx);font-weight:500}.fact .hint{color:var(--tx3)}
+.strip{display:flex;gap:8px;padding:0 12px 12px;overflow:hidden}.strip .th{flex:1 1 0;min-width:0;aspect-ratio:16/9;background:#07090B;border:1px solid var(--line);border-radius:6px;position:relative;overflow:hidden}.strip .th i{position:absolute;border:1.5px solid var(--box)}.strip .th span{position:absolute;left:4px;bottom:2px;font:400 10px var(--mono);color:#AAB2BC}
+.empty{padding:40px 20px;text-align:center;color:var(--tx2)}.empty b{display:block;color:var(--tx);font-size:20px;margin-bottom:4px;font-weight:500}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}.card h3{margin:0 0 2px;font-size:17px;font-weight:500}.card .st{margin:0 0 12px;color:var(--tx2);font-size:14.5px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--tx2);font-size:14px}.tab[aria-selected=true]{background:var(--s3);color:var(--tx);border-color:rgba(255,255,255,.18)}.tab small{font:400 11px var(--mono);color:var(--tx3);margin-left:6px}
+.chart{width:100%;height:auto;display:block}.chart text{font:400 11px var(--mono);fill:var(--tx3)}
+.slider{display:flex;align-items:center;gap:12px;margin:10px 0 6px}.slider input{flex:1;accent-color:var(--box)}.slider .v{font:500 18px var(--mono);min-width:48px}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}.readout div{background:var(--s2);border-radius:8px;padding:8px 12px}.readout b{display:block;font:500 20px var(--mono);letter-spacing:-.02em}.readout span{font-size:13px;color:var(--tx2)}
+.note{font-size:14px;color:var(--tx2);margin:10px 0 0}.btn{height:38px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--s2)}.btn.pri{background:var(--box);color:#14110A;border-color:var(--box);font-weight:500}.btn:disabled{opacity:.5}
+.cam{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14px}.cam:first-of-type{border-top:0}.cam .bar{height:6px;background:var(--s3);border-radius:3px;overflow:hidden}.cam .bar i{display:block;height:100%;background:var(--tx3)}.cam.fl .bar i{background:var(--no)}.cam .n{font:400 12px var(--mono);color:var(--tx2)}.cam.fl b{color:#F8C6BF}.cam small{display:block;color:var(--tx3);font-size:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}input[type=text],input[type=password]{height:38px;border:1px solid var(--line);background:var(--s2);border-radius:8px;padding:0 10px;min-width:0;flex:1 1 160px}
+.agentmsg{display:none;margin-top:8px;background:#3A1E1B;color:#F8C6BF;padding:8px 12px;border-radius:8px;font-size:14.5px}
+#steps{list-style:none;margin:10px 0 0;padding:0;color:var(--tx2);font-size:14px}#steps li{padding:2px 0 2px 16px;position:relative}#steps li:before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--ok)}
+.planout{display:none;margin-top:12px;background:var(--s2);border-radius:8px;padding:12px 14px;font-size:15px}.planout ul{margin:6px 0;padding-left:18px}.planout .ans{margin-bottom:8px}
+details.conn{margin-top:10px;color:var(--tx2);font-size:14px}details.conn summary{cursor:pointer}details .row{margin-top:8px}
+.small{font-size:13px;color:var(--tx3)}.up textarea{width:100%;height:80px;background:var(--s2);border:1px solid var(--line);border-radius:8px;color:var(--tx);font:12px var(--mono);padding:8px}
+@media(prefers-reduced-motion:no-preference){.screen svg{transition:opacity .15s}}
+</style></head><body>
+<div class="top"><span class="logo"><i></i>Alert review</span><span class="sp"></span><span class="m" id="prog"></span></div>
+<main class="wrap">
+ <div class="impact" id="impact"></div>
+ <section>
+  <div class="viewer" id="viewer"></div>
+  <div class="card" style="margin-top:16px"><h3>Cameras to check</h3><p class="st">Reviewers rejected most high-confidence alerts on these. A threshold cannot fix a camera that sees a poster as a person.</p><div id="cams"></div></div>
+ </section>
+ <section>
+  <div class="card"><h3>Threshold by alert type</h3><p class="st" id="thsub">Accept or reject alerts and the curve fills in.</p><div class="tabs" id="tabs" role="tablist"></div><div id="thbody"></div></div>
+  <div class="card"><h3>Ask the agent</h3><p class="st" id="amode"></p>
+   <div class="row"><input type="text" id="q" placeholder="Ask about these alerts" aria-label="Question for the agent"></div>
+   <div class="row" style="margin-top:8px"><input type="password" id="code" placeholder="Access code" aria-label="Access code" autocomplete="off" style="display:none"><button class="btn pri" id="plan">Propose thresholds</button></div>
+   <div class="agentmsg" id="amsg"></div><ul id="steps"></ul><div class="planout" id="planout"></div>
+   <details class="conn"><summary>Connect an agent backend</summary><div class="row"><input type="text" id="apiurl" placeholder="https://your-backend.example" aria-label="Backend address"><button class="btn" id="conbtn">Connect</button></div></details>
+   <p class="small" style="margin-top:10px">The agent reads reviewed alerts with tools and tries thresholds before choosing. It cannot pick a threshold above the one that keeps the real alerts reviewers accepted, and it can only name cameras the rules flagged. All numbers come from the server's own calculation.</p></div>
+  <div class="card up"><h3>Use your own alerts</h3><p class="st">Paste an alert export (id, camera, type, confidence, and optionally a decision). Existing accept or reject decisions are kept.</p><textarea id="csv" placeholder="alert_id,camera,type,confidence,decision" aria-label="Alert export"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="load">Load alerts</button><button class="btn" id="reset">Back to sample</button><span class="small" id="upmsg"></span></div></div>
+ </section>
+</main>
+<script src="config.js"></script>
+<script>
+/*BUNDLE*/
+const D=DOMAIN,$=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S,api='',acode='',agentRes=null,tab=null,hist=[],uploaded=null,thr={};
+function load(sample,up){S=up?{alerts:up.alerts,dec:Object.assign({},up.decisions),queue:up.alerts.filter(a=>!up.decisions[a.id]).map(a=>a.id),days:D.DAYS,types:D.typeTable(up.types)}:{alerts:sample.alerts,dec:Object.assign({},sample.decisions),queue:sample.queue.slice(),days:sample.days,types:D.TYPES};S.byId={};S.alerts.forEach(a=>S.byId[a.id]=a);hist=[];thr={};agentRes=null;tab=null;render()}
+const hash=s=>{let h=2166136261;for(const c of String(s)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return(h>>>0)/4294967296};
+function posOf(a){return a.pos||[.2+.6*hash(a.id),.35+.4*hash(a.id+'y')]}
+function scene(a,big){const[px,py]=posOf(a),W=640,H=360,x=px*W,y=py*H,t=a.type;
+ let o='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14181D"/><stop offset="1" stop-color="#0B0D10"/></linearGradient></defs><rect width="'+W+'" height="'+H+'" fill="url(#fl)"/>';
+ o+='<rect y="150" width="'+W+'" height="210" fill="#0E1114"/>';
+ for(let i=0;i<7;i++)o+='<rect x="'+(20+i*92)+'" y="40" width="64" height="110" fill="#1A1F25"/><rect x="'+(24+i*92)+'" y="'+(52+(i%3)*10)+'" width="56" height="26" fill="#242A31"/><rect x="'+(24+i*92)+'" y="96" width="56" height="30" fill="#20262C"/>';
+ o+='<path d="M0 360 L'+(W*.35)+' 150 M'+W+' 360 L'+(W*.65)+' 150" stroke="#1D232A" stroke-width="2" fill="none"/><path d="M'+(W*.5)+' 360 L'+(W*.5)+' 150" stroke="#2B2616" stroke-width="3" stroke-dasharray="14 12"/>';
+ const person=(cx,cy,s,hat)=>'<g transform="translate('+cx+' '+cy+') scale('+s+')"><circle cx="0" cy="-34" r="7" fill="#7A8794"/>'+(hat?'<path d="M-8 -36 a8 8 0 0 1 16 0z" fill="#C79A2B"/>':'')+'<rect x="-9" y="-26" width="18" height="30" rx="4" fill="'+(t==='ppe'?'#3E4A57':'#C8742B')+'"/><rect x="-8" y="4" width="6" height="26" fill="#2B333C"/><rect x="2" y="4" width="6" height="26" fill="#2B333C"/></g>';
+ const fork=(cx,cy,s)=>'<g transform="translate('+cx+' '+cy+') scale('+s+')"><rect x="-32" y="-26" width="46" height="34" rx="4" fill="#B88A22"/><rect x="-26" y="-48" width="34" height="24" fill="#2A3038"/><rect x="14" y="-56" width="4" height="64" fill="#59626C"/><rect x="18" y="4" width="26" height="4" fill="#59626C"/><circle cx="-18" cy="10" r="9" fill="#050607"/><circle cx="6" cy="10" r="9" fill="#050607"/></g>';
+ if(t==='forklift'){o+=fork(x-52,y+34,1.2)+person(x+22,y+34,1.1,true)}
+ else if(t==='exit'){o+='<rect x="'+(x-34)+'" y="'+(y-62)+'" width="68" height="110" fill="#0B3A27" stroke="#1D6B49" stroke-width="2"/><rect x="'+(x-28)+'" y="'+(y-10)+'" width="56" height="48" fill="#4A3A24"/><rect x="'+(x-20)+'" y="'+(y-30)+'" width="40" height="22" fill="#5A4830"/>'}
+ else if(t==='ppe'){o+=person(x,y+30,1.3,false)}
+ else if(t==='lane'){o+='<rect x="'+(x-90)+'" y="'+(y+14)+'" width="180" height="34" fill="#2B2616" opacity=".7"/>'+person(x,y+34,1.1,true)}
+ else if(t==='spill'){o+='<ellipse cx="'+x+'" cy="'+(y+34)+'" rx="62" ry="12" fill="#1C3A4A" opacity=".85"/>'+'<ellipse cx="'+(x-12)+'" cy="'+(y+31)+'" rx="30" ry="5" fill="#2A5C73" opacity=".6"/>'}
+ else{o+=person(x,y+30,1.2,true)}
+ o+='<rect width="'+W+'" height="'+H+'" fill="#000" opacity=".08"/></svg>';
+ const bx=Math.max(2,px*100-9),by=Math.max(9,py*100-7);return{svg:o,box:{l:bx,t:by,w:20,h:34}}}
+function ctxNow(){return{alerts:S.alerts,dec:S.dec,days:S.days,types:S.types,thresholds:thr}}
+function analysis(){return D.analyze(S.alerts,S.dec,thr,S.days)}
+function tname(t){return(S.types[t]&&S.types[t].name)||t}
+function render(){const R=analysis();S.R=R;
+ const im=D.impact(S.alerts,S.dec,thr,S.days),imR=R.impactRec,use=Object.keys(thr).length?im:imR,rec=!Object.keys(thr).length;
+ $('prog').innerHTML='<b>'+R.reviewed+'</b> reviewed · <b>'+S.queue.length+'</b> in the queue';
+ $('impact').innerHTML='<div><span class="big">'+R.impactNow.beforePerDay+'</span><div class="l">alerts a day at the lowest threshold</div></div><span class="arrow">→</span><div><span class="big g">'+use.afterPerDay+'</span><div class="l">alerts a day '+(rec?'at the recommended thresholds':'at your thresholds')+'</div></div><div><span class="big">'+(use.realKeptPct==null?'–':use.realKeptPct+'%')+'</span><div class="l">of the alerts reviewers accepted stay on</div></div>';
+ viewer();tabsPaint();cams();}
+function viewer(){const id=S.queue[0],v=$('viewer');
+ if(!id){v.innerHTML='<div class="empty"><b>Queue is empty</b>You reviewed every alert. Check the curves on the right, then ask the agent for a plan.</div>';return}
+ const a=S.byId[id],sc=scene(a),nxt=S.queue.slice(1,6).map(i=>S.byId[i]);
+ v.innerHTML='<div class="screen">'+sc.svg+'<div class="hud"><span class="rec">● '+esc(a.camera)+'</span><span>'+esc(camName(a.camera))+'</span></div><div class="hud2">'+esc(a.ts||'')+'</div><div class="box" style="left:'+sc.box.l+'%;top:'+sc.box.t+'%;width:'+sc.box.w+'%;height:'+sc.box.h+'%"><span class="tag">'+esc(tname(a.type))+' '+a.conf.toFixed(2)+'</span></div></div>'+
+ '<div class="actions"><button class="act ok" id="acc"><kbd>A</kbd>Real alert</button><button class="act no" id="rej"><kbd>R</kbd>Not an issue</button><button class="act q" id="skip"><kbd>S</kbd>Skip</button><button class="act q" id="undo"'+(hist.length?'':' disabled')+'><kbd>U</kbd>Undo</button></div>'+
+ '<div class="fact" id="fact">'+(a.cause?'<span class="hint">Unsure? The sample alert shows its cause after you decide.</span>':'')+'</div>'+
+ '<div class="strip">'+nxt.map(n=>{const p=posOf(n);return'<div class="th">'+scene(n).svg.replace('<svg ','<svg style="width:100%;height:100%" ')+'<i style="left:'+Math.max(2,p[0]*100-9)+'%;top:'+Math.max(9,p[1]*100-7)+'%;width:20%;height:34%"></i><span>'+esc(n.camera)+' '+n.conf.toFixed(2)+'</span></div>'}).join('')+'</div>';
+ $('acc').onclick=()=>decide('a');$('rej').onclick=()=>decide('r');$('skip').onclick=skip;$('undo').onclick=undo}
+function camName(id){const c=D.CAMERAS.find(x=>x[0]===id);return c?c[1]+' · '+c[2]:''}
+function decide(d){const id=S.queue[0];if(!id)return;const a=S.byId[id];S.dec[id]=d;S.queue.shift();hist.push(id);agentRes=null;$('planout').style.display='none';$('steps').innerHTML='';
+ const was=S.R.recs[a.type]&&S.R.recs[a.type].threshold;render();const f=$('fact');if(f&&a.cause){/* shown on the next card, so also toast below */}
+ toast(a,d,was)}
+let tt;function toast(a,d,was){const R=S.R,r=R.recs[a.type],now=r&&r.threshold;let msg=(d==='a'?'Accepted':'Rejected')+' '+a.id+'.';if(a.cause)msg+=' In the sample: '+a.cause+'.';if(now!=null&&was!==now)msg+=' Recommended threshold for '+tname(a.type).toLowerCase()+' is now '+now.toFixed(2)+'.';const f=$('fact');if(f)f.innerHTML='<b>'+esc(msg)+'</b>'}
+function skip(){if(S.queue.length>1){S.queue.push(S.queue.shift());viewer()}}
+function undo(){const id=hist.pop();if(!id)return;delete S.dec[id];S.queue.unshift(id);agentRes=null;render()}
+document.addEventListener('keydown',e=>{if(/input|textarea|select/i.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;const k=e.key.toLowerCase();if(k==='a')decide('a');else if(k==='r')decide('r');else if(k==='s')skip();else if(k==='u')undo()});
+function types(){return D.typesIn(S.alerts)}
+function tabsPaint(){const ts=types();if(!tab||!ts.includes(tab))tab=ts[0];$('tabs').innerHTML=ts.map(t=>{const r=S.R.recs[t];return'<button class="tab" role="tab" data-t="'+esc(t)+'" aria-selected="'+(t===tab)+'">'+esc(tname(t))+'<small>'+r.curve[0].shown+'</small></button>'}).join('');
+ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;tabsPaint()});thBody()}
+function curveSvg(r,cur){const W=520,H=190,L=34,Rr=10,T=10,B=26,x=t=>L+(t-.3)/.65*(W-L-Rr),y=v=>T+(1-v)*(H-T-B);let o='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Precision and share of real alerts kept at each threshold">';
+ [0,.25,.5,.75,1].forEach(v=>{o+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="rgba(255,255,255,.07)"/><text x="'+(L-6)+'" y="'+(y(v)+4)+'" text-anchor="end">'+Math.round(v*100)+'</text>'});
+ D.STEPS.filter((_,i)=>i%2===0).forEach(t=>{o+='<text x="'+x(t)+'" y="'+(H-8)+'" text-anchor="middle">'+t.toFixed(2)+'</text>'});
+ o+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(D.TARGET)+'" y2="'+y(D.TARGET)+'" stroke="#F1B93F" stroke-dasharray="3 4" opacity=".5"/>';
+ const need=D.isCritical(tab)?D.KEEP_CRITICAL:D.KEEP;o+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(need)+'" y2="'+y(need)+'" stroke="#52C48C" stroke-dasharray="3 4" opacity=".5"/>';
+ const line=(k,c)=>{const pts=r.curve.filter(p=>p[k]!=null&&p.shown>=D.MIN_N).map(p=>x(p.t)+','+y(p[k]));return pts.length>1?'<polyline fill="none" stroke="'+c+'" stroke-width="2.2" points="'+pts.join(' ')+'"/>':''};
+ o+=line('recall','#52C48C')+line('precision','#F1B93F');
+ if(r.threshold!=null)o+='<circle cx="'+x(r.threshold)+'" cy="'+y(r.point.precision)+'" r="5" fill="#0D0F12" stroke="#F1B93F" stroke-width="2"/>';
+ o+='<line x1="'+x(cur)+'" x2="'+x(cur)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#E8EBEF" stroke-width="1.5"/></svg>';
+ return o+'<div class="small" style="display:flex;gap:16px;margin-top:2px"><span><span style="color:#F1B93F">━</span> precision (alerts that were real)</span><span><span style="color:#52C48C">━</span> real alerts kept</span></div>'}
+function thBody(){const r=S.R.recs[tab],cur=thr[tab]!=null?thr[tab]:(r.threshold!=null?r.threshold:.3),p=r.curve.reduce((b,x)=>Math.abs(x.t-cur)<Math.abs(b.t-cur)?x:b);
+ $('thsub').textContent=r.curve[0].shown+' reviewed '+tname(tab).toLowerCase()+' alerts. '+r.reason;
+ $('thbody').innerHTML=curveSvg(r,cur)+'<div class="slider"><label for="sl" class="small">Threshold</label><input id="sl" type="range" min="0.3" max="0.95" step="0.05" value="'+cur+'"><span class="v" id="slv">'+cur.toFixed(2)+'</span></div>'+
+ '<div class="readout"><div><b>'+p.perDay+'</b><span>alerts a day</span></div><div><b>'+(p.precision==null?'–':Math.round(p.precision*100)+'%')+'</b><span>were real</span></div><div><b>'+(p.recall==null?'–':Math.round(p.recall*100)+'%')+'</b><span>real alerts kept</span></div></div>'+
+ '<div class="row" style="margin-top:10px">'+(r.threshold!=null?'<button class="btn" id="userec">Use recommended '+r.threshold.toFixed(2)+'</button>':'')+(thr[tab]!=null?'<button class="btn" id="clearth">Clear</button>':'')+'</div>';
+ $('sl').oninput=e=>{thr[tab]=+e.target.value;render()};if($('userec'))$('userec').onclick=()=>{thr[tab]=r.threshold;render()};if($('clearth'))$('clearth').onclick=()=>{delete thr[tab];render()}}
+function cams(){const cs=S.R.cams.slice().sort((a,b)=>(b.flagged-a.flagged)||((b.rejectRate||0)-(a.rejectRate||0))).slice(0,6);
+ $('cams').innerHTML=cs.map(c=>'<div class="cam'+(c.flagged?' fl':'')+'"><div><b>'+esc(c.id)+'</b> '+esc(c.name)+(c.site?'<small>'+esc(c.site)+'</small>':'')+'</div><div class="bar" title="share of high-confidence alerts rejected"><i style="width:'+Math.round((c.rejectRate||0)*100)+'%"></i></div><div class="n">'+(c.highReviewed?c.highRejected+' of '+c.highReviewed+' rejected':'too few reviewed')+'</div></div>').join('')}
+async function setApi(u){api=(u||'').replace(/\/+$/,'');$('apiurl').value=api;const a=$('amode');if(!api){a.textContent='Rule-based in your browser. Connect a backend and an AI agent proposes thresholds.';$('code').style.display='none';return}
+ try{const j=await(await fetch(api+'/api/agent')).json();$('code').style.display=j.needsCode?'':'none';a.textContent=j.enabled?'AI agent on ('+j.provider+', '+j.model+'). It reads reviewed alerts and tries thresholds.':'Backend connected, but no model key is set there. You get the rule-based plan.'}catch(e){a.textContent='Could not reach that backend. Check the address.'}}
+$('conbtn').onclick=()=>{const u=$('apiurl').value.trim();try{localStorage.setItem('vx_api',u)}catch(e){}setApi(u)};
+$('code').oninput=()=>{acode=$('code').value};
+function rows(){return S.alerts.map(a=>[a.id,a.camera,a.type,a.conf,S.dec[a.id]||''])}
+function planPaint(P){const el=$('planout');let h='';if(P.answer)h+='<div class="ans"><b>Answer:</b> '+esc(P.answer)+'</div>';if(P.summary)h+='<div class="ans">'+esc(P.summary)+'</div>';
+ h+='<ul>'+P.lines.map(l=>'<li><b>'+esc(l.name)+'</b> at '+l.threshold.toFixed(2)+': '+l.perDay+' a day, '+(l.precision==null?'':Math.round(l.precision*100)+'% real, ')+Math.round((l.kept||0)*100)+'% of real alerts kept'+(l.partial?' (no setting reaches '+Math.round(D.TARGET*100)+'% real without losing alerts)':'')+'</li>').join('')+'</ul>';
+ h+='<div>'+P.impactNow.beforePerDay+' → <b>'+P.impactAfter.afterPerDay+'</b> alerts a day, '+(P.impactAfter.realKeptPct==null?'–':P.impactAfter.realKeptPct+'%')+' of accepted alerts stay on.</div>';
+ if(P.inspect.length)h+='<div style="margin-top:6px">Check cameras: <b>'+P.inspect.map(esc).join(', ')+'</b></div>';
+ h+='<div class="row" style="margin-top:10px"><button class="btn pri" id="apply">Apply these thresholds</button></div>';el.innerHTML=h;el.style.display='block';$('apply').onclick=()=>{Object.assign(thr,P.thresholds);render()}}
+$('plan').onclick=async()=>{const msg=$('amsg');msg.style.display='none';$('steps').innerHTML='';$('planout').style.display='none';
+ const rules=D.analyze(S.alerts,S.dec,thr,S.days);
+ if(!api){const P=localPlan(rules);planPaint(P);msg.textContent='This is the rule-based plan. Connect an agent backend to have an AI agent check it.';msg.style.display='block';return}
+ $('plan').disabled=true;$('plan').textContent='Reading alerts…';
+ try{const r=await fetch(api+'/api/agent',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({alerts:rows(),types:typeNames(),days:S.days,thresholds:thr,question:$('q').value,code:$('code').value})}),j=await r.json();
+  if(!r.ok){msg.textContent=r.status===401?'Wrong or missing access code.':(j.error||'The backend refused the request.');msg.style.display='block'}
+  else{$('steps').innerHTML=(j.trace||[]).map(s=>'<li>'+esc(s.note)+'</li>').join('');planPaint(j.plan);if(j.error){msg.textContent=j.error+' Showing the rule-based plan.';msg.style.display='block'}}
+ }catch(e){msg.textContent='Could not reach the backend.';msg.style.display='block'}
+ $('plan').disabled=false;$('plan').textContent='Propose thresholds'};
+function typeNames(){const o={};types().forEach(t=>{if(!D.TYPES[t])o[t]=tname(t)});return o}
+function localPlan(R){return AGENT.basePlan({alerts:S.alerts,dec:S.dec,days:S.days,types:S.types,thresholds:thr,rules:R})}
+$('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'.'};
+$('reset').onclick=()=>{uploaded=null;load(sample);$('upmsg').textContent=''};
+const sample=D.makeSample();
+(function init(){let u=(window.APP_CONFIG&&window.APP_CONFIG.apiBase)||'';try{const q=new URLSearchParams(location.search).get('api');if(q){u=q;localStorage.setItem('vx_api',q)}else if(!u)u=localStorage.getItem('vx_api')||''}catch(e){}setApi(u);load(sample)})();
+</script></body></html>
