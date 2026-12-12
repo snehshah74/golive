@@ -154,5 +154,5 @@ function localPlan(R){return AGENT.basePlan({alerts:S.alerts,dec:S.dec,days:S.da
 $('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'.'};
 $('reset').onclick=()=>{uploaded=null;load(sample);$('upmsg').textContent=''};
 const sample=D.makeSample();
-(function init(){let u=(window.APP_CONFIG&&window.APP_CONFIG.apiBase)||'';try{const q=new URLSearchParams(location.search).get('api');if(q){u=q;localStorage.setItem('vx_api',q)}else if(!u)u=localStorage.getItem('vx_api')||''}catch(e){}setApi(u);load(sample)})();
+(function init(){let u=(window.APP_CONFIG&&window.APP_CONFIG.apiBase)||'';try{const q=new URLSearchParams(location.search).get('api');if(q){u=q;localStorage.setItem('vx_api',q)}else if(!u)u=localStorage.getItem('vx_api')||''}catch(e){}if(!u){fetch(location.origin+'/api/agent').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&typeof j.enabled==='boolean')setApi(location.origin)}).catch(function(){})}setApi(u);load(sample)})();
 </script></body></html>
