@@ -28,3 +28,23 @@ chk('Tried spill at 0.60' in pg.inner_text('#steps') and 'Plan submitted' in pg.
 chk('Start with camera C07' in pg.inner_text('#planout') and 'C07' in pg.inner_text('#planout') and 'C99' not in pg.inner_text('#planout'), 'answer shown and invented camera dropped')
 pg.click('#apply'); pg.wait_for_timeout(200)
 chk('your thresholds' in pg.inner_text('#impact'), 'applying the plan sets thresholds')
+
+# ---- real export upload ----
+import random
+random.seed(3)
+rows = ['Event ID,Device,Detection,Score,Verdict,Created']
+for i in range(7000):
+    cam = random.choice(['Dock 1, east','Dock 2','Gate','Lobby','Yard cam 7']); ty = random.choice(['No hard hat','No vest','Forklift speeding','Near miss'])
+    v = random.choice(['True positive','False alarm','Pending','']) if i % 3 else ''
+    rows.append(f'{i},"{cam}",{ty},{int(random.random()*100)}%,{v},2026-12-0{1+i%9}')
+open('/tmp/vx_big.csv','w').write('\n'.join(rows)+'\n')
+pg.goto(f'http://127.0.0.1:{B}/'); pg.wait_for_timeout(500)
+pg.set_input_files('#ifile','/tmp/vx_big.csv'); pg.wait_for_timeout(1500)
+chk('vx_big.csv' in pg.inner_text('#ititle') and '7,000 alerts' in pg.inner_text('#isub'), 'a 7,000-row export with other column names loads')
+chk('"Device" as camera' in pg.inner_text('#isub') and '"Verdict" as decision' in pg.inner_text('#isub'), 'matched columns are shown')
+body = pg.inner_text('body'); chk('Dock 1, east' in body and 'Dock 1"' not in body, 'quoted commas stay inside one camera name')
+pg.fill('#apiurl', f'http://127.0.0.1:{A}') if pg.is_visible('#apiurl') else None
+pg.evaluate("document.querySelector('details.conn')&&(document.querySelector('details.conn').open=true)")
+pg.fill('#apiurl', f'http://127.0.0.1:{A}'); pg.click('#conbtn'); pg.wait_for_timeout(500)
+pg.fill('#code','sesame'); pg.click('#plan'); pg.wait_for_timeout(2500)
+chk('The agent read 5,000 of them' in pg.inner_text('#amsg'), 'a big file is capped for the agent and says so: ' + pg.inner_text('#amsg')[:160])

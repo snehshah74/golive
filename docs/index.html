@@ -129,20 +129,54 @@ function analyze(alerts, dec, thresholds, days) {
   return { days, reviewed: decided(alerts, dec).length, total: alerts.length, recs, cams, flagged: cams.filter(c => c.flagged), recThresholds: rec, impactRec: impact(alerts, dec, Object.assign({}, thresholds || {}, rec), days), impactNow: impact(alerts, dec, thresholds || {}, days), thresholds: thresholds || {} };
 }
 // Alert export upload: alert id, camera, type, confidence, timestamp, decision
+function splitCSV(text) {
+  text = String(text || '').replace(/^﻿/, ''); const first = text.split(/\r?\n/)[0] || '';
+  const cnt = c => first.split(c).length - 1; const d = [',', '\t', ';', '|'].sort((x, y) => cnt(y) - cnt(x))[0];
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+    else if (c === '"') q = true; else if (c === d) { row.push(cur); cur = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cur); cur = ''; if (row.some(x => x.trim() !== '')) rows.push(row); row = []; if (rows.length > 200001) break; }
+    else cur += c;
+  }
+  row.push(cur); if (row.some(x => x.trim() !== '')) rows.push(row); return rows;
+}
+const ASYN = {
+  id: ['alertid', 'id', 'alert', 'eventid', 'detectionid', 'incidentid', 'uuid', 'alertnumber', 'ref', 'alertuuid'],
+  conf: ['confidence', 'score', 'conf', 'probability', 'prob', 'certainty', 'confidencescore', 'modelscore', 'detectionscore', 'confidencelevel'],
+  type: ['type', 'alerttype', 'category', 'rule', 'event', 'eventtype', 'detection', 'detectiontype', 'class', 'alertcategory', 'alertname', 'behavior', 'hazard', 'risktype', 'violation'],
+  cam: ['camera', 'cameraid', 'cameraname', 'cam', 'device', 'deviceid', 'devicename', 'source', 'channel', 'location', 'zone', 'site', 'area', 'stream'],
+  dec: ['decision', 'review', 'reviewresult', 'reviewstatus', 'status', 'label', 'outcome', 'verdict', 'disposition', 'resolution', 'result', 'feedback', 'reviewoutcome', 'validation'],
+  ts: ['timestamp', 'time', 'date', 'createdat', 'datetime', 'detectedat', 'eventtime', 'occurredat', 'created'],
+};
+const ALOOSE = { id: ['alertid', 'eventid', 'detectionid'], conf: ['confid', 'score', 'probab'], type: ['type', 'categor', 'rule', 'class'], cam: ['camera', 'device', 'channel'], dec: ['decision', 'review', 'verdict', 'outcome', 'disposition'], ts: ['time', 'date', 'created'] };
+const ACC = /^(a$|accept|real|true|valid|tp|yes|y$|confirm|correct|genuine|actionable|escalat)/, REJ = /^(r$|reject|false|fp|no|n$|dismiss|invalid|noise|incorrect|not |ignore|spurious)/;
 function parseAlerts(csv) {
-  const lines = String(csv || '').split(/\r?\n/).filter(l => l.trim()); if (lines.length < 2) return { error: 'The file needs a header row and at least one alert.' };
-  const d = [',', '\t', ';', '|'].sort((a, b) => lines[0].split(b).length - lines[0].split(a).length)[0], norm = s => s.toLowerCase().replace(/[^a-z]/g, '');
-  const head = lines[0].split(d).map(norm), col = ns => head.findIndex(h => ns.includes(h));
-  const c = { id: col(['alertid', 'id', 'alert']), cam: col(['camera', 'cameraid', 'cam']), type: col(['type', 'alerttype', 'category', 'rule']), conf: col(['confidence', 'score', 'conf']), ts: col(['timestamp', 'time', 'date', 'createdat']), dec: col(['decision', 'review', 'status', 'label', 'outcome']) };
-  const miss = ['cam:a camera column', 'type:an alert type column', 'conf:a confidence column'].filter(x => c[x.split(':')[0]] < 0).map(x => x.split(':')[1]);
-  if (miss.length) return { error: 'Missing ' + miss.join(', ') + '. Found: ' + lines[0] + '.' };
-  const alerts = [], dec = {}, typesSeen = {}, camsSeen = {}; let skipped = 0;
-  lines.slice(1).forEach((l, i) => { const p = l.split(d).map(s => s.trim().replace(/^"|"$/g, '')); let conf = parseFloat(p[c.conf]); if (conf > 1 && conf <= 100) conf /= 100; if (!(conf >= 0 && conf <= 1) || !p[c.type] || !p[c.cam]) { skipped++; return; }
-    const tname = p[c.type], tid = 'u_' + tname.toLowerCase().replace(/[^a-z0-9]+/g, '_'); typesSeen[tid] = tname; camsSeen[p[c.cam]] = 1; const id = (c.id >= 0 && p[c.id]) || 'U' + (i + 1);
-    alerts.push({ id, camera: p[c.cam], type: tid, conf: Math.round(conf * 100) / 100, ts: c.ts >= 0 ? p[c.ts] : '', uploaded: true }); const dv = c.dec >= 0 ? p[c.dec].toLowerCase() : ''; if (/^(a|accept|accepted|real|true|valid|tp|yes|confirmed)/.test(dv)) dec[id] = 'a'; else if (/^(r|reject|rejected|false|fp|no|dismiss|invalid)/.test(dv)) dec[id] = 'r'; });
-  if (!alerts.length) return { error: 'No alerts could be read. Confidence should be 0 to 1 or 0 to 100.' };
-  if (Object.keys(typesSeen).length > 12) return { error: 'More than 12 alert types. Use a coarser type column.' };
-  return { alerts, decisions: dec, types: typesSeen, skipped };
+  const rows = splitCSV(csv); if (rows.length < 2) return { error: 'The file needs a header row and at least one alert.' };
+  const header = rows[0].map(h => h.trim()), keys = header.map(h => h.toLowerCase().replace(/[^a-z0-9]/g, '')), used = new Set(), c = {};
+  ['id', 'conf', 'type', 'cam', 'dec', 'ts'].forEach(f => { const i = keys.findIndex((k, j) => !used.has(j) && ASYN[f].includes(k)); if (i >= 0) { c[f] = i; used.add(i); } });
+  ['id', 'conf', 'type', 'cam', 'dec', 'ts'].forEach(f => { if (c[f] != null) return; const i = keys.findIndex((k, j) => !used.has(j) && ALOOSE[f].some(w => k.includes(w))); if (i >= 0) { c[f] = i; used.add(i); } });
+  const miss = [['cam', 'a camera column'], ['type', 'an alert type column'], ['conf', 'a confidence column']].filter(x => c[x[0]] == null).map(x => x[1]);
+  if (miss.length) return { error: 'Missing ' + miss.join(', ') + '. Found: ' + header.filter(Boolean).slice(0, 14).join(', ') + '.' };
+  const alerts = [], dec = {}, counts = {}, names = {}; let skipped = 0;
+  rows.slice(1, 200001).forEach((r, i) => {
+    const g = f => c[f] == null ? '' : String(r[c[f]] == null ? '' : r[c[f]]).trim();
+    let conf = parseFloat(g('conf').replace('%', '')); if (conf > 1 && conf <= 100) conf /= 100;
+    const tname = g('type'), cam = g('cam');
+    if (!(conf >= 0 && conf <= 1) || !tname || !cam) { skipped++; return; }
+    const tid = 'u_' + tname.toLowerCase().replace(/[^a-z0-9]+/g, '_'); counts[tid] = (counts[tid] || 0) + 1; names[tid] = tname;
+    const id = g('id') || 'U' + (i + 1);
+    alerts.push({ id, camera: cam, type: tid, conf: Math.round(conf * 100) / 100, ts: g('ts'), uploaded: true });
+    const dv = g('dec').toLowerCase(); if (ACC.test(dv)) dec[id] = 'a'; else if (REJ.test(dv)) dec[id] = 'r';
+  });
+  if (!alerts.length) return { error: 'No alerts could be read. Confidence should be 0 to 1 or 0 to 100, and every row needs a camera and a type.' };
+  let note = '';
+  const ids = Object.keys(counts).sort((x, y) => counts[y] - counts[x]);
+  if (ids.length > 12) { const keep = new Set(ids.slice(0, 11)); alerts.forEach(a => { if (!keep.has(a.type)) a.type = 'u_other'; }); names.u_other = 'Other'; note = (ids.length - 11) + ' rare alert types were grouped as Other.'; }
+  const types = {}; alerts.forEach(a => { types[a.type] = names[a.type]; });
+  const L = { id: 'alert id', conf: 'confidence', type: 'alert type', cam: 'camera', dec: 'decision', ts: 'time' }, mapping = {}; Object.keys(c).forEach(f => { mapping[f] = header[c[f]]; });
+  return { alerts, decisions: dec, types, skipped, mapping, labels: L, note, decided: Object.keys(dec).length };
 }
 // the table of types is extended with uploaded types
 function typeTable(types) { const t = Object.assign({}, TYPES); Object.keys(types || {}).forEach(k => { t[k] = { name: types[k], critical: isCritical(k) }; }); return t; }
@@ -290,7 +324,8 @@ async function setApi(u){api=(u||'').replace(/\/+$/,'');$('apiurl').value=api;co
  try{const j=await(await fetch(api+'/api/agent')).json();$('code').style.display=j.needsCode?'':'none';a.textContent=j.enabled?'AI agent on ('+j.provider+', '+j.model+'). It reads reviewed alerts and tries thresholds.':'Backend connected, but no model key is set there. You get the rule-based plan.'}catch(e){a.textContent='Could not reach that backend. Check the address.'}}
 $('conbtn').onclick=()=>{const u=$('apiurl').value.trim();try{localStorage.setItem('vx_api',u)}catch(e){}setApi(u)};
 $('code').oninput=()=>{acode=$('code').value};
-function rows(){return S.alerts.map(a=>[a.id,a.camera,a.type,a.conf,S.dec[a.id]||''])}
+function pick(){let a=S.alerts;if(a.length>5000){const d=a.filter(x=>S.dec[x.id]),u=a.filter(x=>!S.dec[x.id]),kd=Math.min(d.length,4000);a=d.slice(-kd).concat(u.slice(-(5000-kd)))}return a}
+function rows(){return pick().map(a=>[a.id,a.camera,a.type,a.conf,S.dec[a.id]||''])}
 function planPaint(P){const el=$('planout');let h='';if(P.answer)h+='<div class="ans"><b>Answer:</b> '+esc(P.answer)+'</div>';if(P.summary)h+='<div class="ans">'+esc(P.summary)+'</div>';
  h+='<ul>'+P.lines.map(l=>'<li><b>'+esc(l.name)+'</b> at '+l.threshold.toFixed(2)+': '+l.perDay+' a day, '+(l.precision==null?'':Math.round(l.precision*100)+'% real, ')+Math.round((l.kept||0)*100)+'% of real alerts kept'+(l.partial?' (no setting reaches '+Math.round(D.TARGET*100)+'% real without losing alerts)':'')+'</li>').join('')+'</ul>';
  h+='<div>'+P.impactNow.beforePerDay+' → <b>'+P.impactAfter.afterPerDay+'</b> alerts a day, '+(P.impactAfter.realKeptPct==null?'–':P.impactAfter.realKeptPct+'%')+' of accepted alerts stay on.</div>';
@@ -302,12 +337,12 @@ $('plan').onclick=async()=>{const msg=$('amsg');msg.style.display='none';$('step
  $('plan').disabled=true;$('plan').textContent='Reading alerts…';
  try{const r=await fetch(api+'/api/agent',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({alerts:rows(),types:typeNames(),days:S.days,thresholds:thr,question:$('q').value,code:$('code').value})}),j=await r.json();
   if(!r.ok){msg.textContent=r.status===401?'Wrong or missing access code.':(j.error||'The backend refused the request.');msg.style.display='block'}
-  else{$('steps').innerHTML=(j.trace||[]).map(s=>'<li>'+esc(s.note)+'</li>').join('');planPaint(j.plan);if(j.error){msg.textContent=j.error+' Showing the rule-based plan.';msg.style.display='block'}}
+  else{$('steps').innerHTML=(j.trace||[]).map(s=>'<li>'+esc(s.note)+'</li>').join('');planPaint(j.plan);if(j.error){msg.textContent=j.error+' Showing the rule-based plan.';msg.style.display='block'}else if(S.alerts.length>5000){msg.textContent='Your file has '+S.alerts.length.toLocaleString()+' alerts. The agent read 5,000 of them: every decided alert first, then the most recent. The numbers in the plan come from those 5,000.';msg.style.display='block'}}
  }catch(e){msg.textContent='Could not reach the backend.';msg.style.display='block'}
  $('plan').disabled=false;$('plan').textContent='Propose thresholds'};
 function typeNames(){const o={};types().forEach(t=>{if(!D.TYPES[t])o[t]=tname(t)});return o}
 function localPlan(R){return AGENT.basePlan({alerts:S.alerts,dec:S.dec,days:S.days,types:S.types,thresholds:thr,rules:R})}
-$('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'.'};
+$('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length.toLocaleString()+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'. '+u.decided+' already have a decision. Matched '+Object.keys(u.mapping).map(f=>'"'+u.mapping[f]+'" as '+u.labels[f]).join(', ')+'.'+(u.note?' '+u.note:'')};
 $('reset').onclick=()=>{uploaded=null;load(sample);$('upmsg').textContent=''};
 const sample=D.makeSample();
 (function init(){let u=(window.APP_CONFIG&&window.APP_CONFIG.apiBase)||'';try{const q=new URLSearchParams(location.search).get('api');if(q){u=q;localStorage.setItem('vx_api',q)}else if(!u)u=localStorage.getItem('vx_api')||''}catch(e){}if(!u){fetch(location.origin+'/api/agent').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&typeof j.enabled==='boolean')setApi(location.origin)}).catch(function(){})}setApi(u);load(sample)})();

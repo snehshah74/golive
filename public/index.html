@@ -134,7 +134,8 @@ async function setApi(u){api=(u||'').replace(/\/+$/,'');$('apiurl').value=api;co
  try{const j=await(await fetch(api+'/api/agent')).json();$('code').style.display=j.needsCode?'':'none';a.textContent=j.enabled?'AI agent on ('+j.provider+', '+j.model+'). It reads reviewed alerts and tries thresholds.':'Backend connected, but no model key is set there. You get the rule-based plan.'}catch(e){a.textContent='Could not reach that backend. Check the address.'}}
 $('conbtn').onclick=()=>{const u=$('apiurl').value.trim();try{localStorage.setItem('vx_api',u)}catch(e){}setApi(u)};
 $('code').oninput=()=>{acode=$('code').value};
-function rows(){return S.alerts.map(a=>[a.id,a.camera,a.type,a.conf,S.dec[a.id]||''])}
+function pick(){let a=S.alerts;if(a.length>5000){const d=a.filter(x=>S.dec[x.id]),u=a.filter(x=>!S.dec[x.id]),kd=Math.min(d.length,4000);a=d.slice(-kd).concat(u.slice(-(5000-kd)))}return a}
+function rows(){return pick().map(a=>[a.id,a.camera,a.type,a.conf,S.dec[a.id]||''])}
 function planPaint(P){const el=$('planout');let h='';if(P.answer)h+='<div class="ans"><b>Answer:</b> '+esc(P.answer)+'</div>';if(P.summary)h+='<div class="ans">'+esc(P.summary)+'</div>';
  h+='<ul>'+P.lines.map(l=>'<li><b>'+esc(l.name)+'</b> at '+l.threshold.toFixed(2)+': '+l.perDay+' a day, '+(l.precision==null?'':Math.round(l.precision*100)+'% real, ')+Math.round((l.kept||0)*100)+'% of real alerts kept'+(l.partial?' (no setting reaches '+Math.round(D.TARGET*100)+'% real without losing alerts)':'')+'</li>').join('')+'</ul>';
  h+='<div>'+P.impactNow.beforePerDay+' → <b>'+P.impactAfter.afterPerDay+'</b> alerts a day, '+(P.impactAfter.realKeptPct==null?'–':P.impactAfter.realKeptPct+'%')+' of accepted alerts stay on.</div>';
@@ -146,12 +147,12 @@ $('plan').onclick=async()=>{const msg=$('amsg');msg.style.display='none';$('step
  $('plan').disabled=true;$('plan').textContent='Reading alerts…';
  try{const r=await fetch(api+'/api/agent',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({alerts:rows(),types:typeNames(),days:S.days,thresholds:thr,question:$('q').value,code:$('code').value})}),j=await r.json();
   if(!r.ok){msg.textContent=r.status===401?'Wrong or missing access code.':(j.error||'The backend refused the request.');msg.style.display='block'}
-  else{$('steps').innerHTML=(j.trace||[]).map(s=>'<li>'+esc(s.note)+'</li>').join('');planPaint(j.plan);if(j.error){msg.textContent=j.error+' Showing the rule-based plan.';msg.style.display='block'}}
+  else{$('steps').innerHTML=(j.trace||[]).map(s=>'<li>'+esc(s.note)+'</li>').join('');planPaint(j.plan);if(j.error){msg.textContent=j.error+' Showing the rule-based plan.';msg.style.display='block'}else if(S.alerts.length>5000){msg.textContent='Your file has '+S.alerts.length.toLocaleString()+' alerts. The agent read 5,000 of them: every decided alert first, then the most recent. The numbers in the plan come from those 5,000.';msg.style.display='block'}}
  }catch(e){msg.textContent='Could not reach the backend.';msg.style.display='block'}
  $('plan').disabled=false;$('plan').textContent='Propose thresholds'};
 function typeNames(){const o={};types().forEach(t=>{if(!D.TYPES[t])o[t]=tname(t)});return o}
 function localPlan(R){return AGENT.basePlan({alerts:S.alerts,dec:S.dec,days:S.days,types:S.types,thresholds:thr,rules:R})}
-$('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'.'};
+$('load').onclick=()=>{const u=D.parseAlerts($('csv').value);if(u.error){$('upmsg').textContent=u.error;return}uploaded=u;load(null,u);$('upmsg').textContent='Loaded '+u.alerts.length.toLocaleString()+' alerts'+(u.skipped?', skipped '+u.skipped:'')+'. '+u.decided+' already have a decision. Matched '+Object.keys(u.mapping).map(f=>'"'+u.mapping[f]+'" as '+u.labels[f]).join(', ')+'.'+(u.note?' '+u.note:'')};
 $('reset').onclick=()=>{uploaded=null;load(sample);$('upmsg').textContent=''};
 const sample=D.makeSample();
 (function init(){let u=(window.APP_CONFIG&&window.APP_CONFIG.apiBase)||'';try{const q=new URLSearchParams(location.search).get('api');if(q){u=q;localStorage.setItem('vx_api',q)}else if(!u)u=localStorage.getItem('vx_api')||''}catch(e){}if(!u){fetch(location.origin+'/api/agent').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&typeof j.enabled==='boolean')setApi(location.origin)}).catch(function(){})}setApi(u);load(sample)})();
