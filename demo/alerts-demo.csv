@@ -1,0 +1,1401 @@
+Alert ID,Camera,Alert type,Confidence score,Review status,Detected at
+EVT-90000,Aisle 4,Person in vehicle lane,0.57,,2026-12-06 16:15:52
+EVT-90001,Loading bay,Forklift near-miss,0.51,False alarm,2026-12-10 17:09:28
+EVT-90002,Dock 1,Forklift near-miss,0.35,False alarm,2026-12-04 14:45:37
+EVT-90003,Aisle 4,Forklift near-miss,0.56,Confirmed,2026-12-07 20:36:12
+EVT-90004,Loading bay,Forklift near-miss,0.43,False alarm,2026-12-06 01:54:09
+EVT-90005,Loading bay,Person in vehicle lane,0.63,False alarm,2026-12-08 08:10:47
+EVT-90006,Pack line,Person in vehicle lane,0.37,False alarm,2026-12-06 05:29:55
+EVT-90007,Pack line,Forklift near-miss,0.90,Confirmed,2026-12-04 03:51:55
+EVT-90008,Aisle 4,Person in vehicle lane,0.36,False alarm,2026-12-07 10:19:04
+EVT-90009,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-06 10:21:53
+EVT-90010,Yard gate,No hard hat or vest,0.99,Confirmed,2026-12-09 12:46:18
+EVT-90011,Dock 2,Person in vehicle lane,0.70,Confirmed,2026-12-07 14:18:17
+EVT-90012,Aisle 9,Forklift near-miss,0.72,,2026-12-04 19:38:33
+EVT-90013,Aisle 9,Floor spill,0.64,False alarm,2026-12-05 11:28:10
+EVT-90014,Dock 2,Forklift near-miss,0.69,False alarm,2026-12-06 07:47:56
+EVT-90015,Dock 2,Forklift near-miss,0.72,False alarm,2026-12-08 17:09:48
+EVT-90016,Pack line,Person in vehicle lane,0.59,False alarm,2026-12-06 10:45:57
+EVT-90017,Aisle 4,Blocked exit,0.39,False alarm,2026-12-07 11:30:53
+EVT-90018,Pack line,Floor spill,0.99,Confirmed,2026-12-05 22:21:23
+EVT-90019,Dock 2,Blocked exit,0.52,False alarm,2026-12-06 22:19:06
+EVT-90020,Loading bay,No hard hat or vest,0.61,False alarm,2026-12-07 04:28:30
+EVT-90021,Dock 1,Floor spill,0.99,Confirmed,2026-12-05 07:32:37
+EVT-90022,Loading bay,No hard hat or vest,0.98,Confirmed,2026-12-09 19:10:44
+EVT-90023,Dock 2,No hard hat or vest,0.68,False alarm,2026-12-09 20:41:11
+EVT-90024,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-08 15:38:49
+EVT-90025,Aisle 9,Person in vehicle lane,0.80,Confirmed,2026-12-08 02:44:36
+EVT-90026,Yard gate,Person in vehicle lane,0.73,Confirmed,2026-12-05 22:36:28
+EVT-90027,Aisle 9,Person in vehicle lane,0.63,False alarm,2026-12-10 00:29:28
+EVT-90028,Dock 2,Person in vehicle lane,0.75,Confirmed,2026-12-04 09:15:14
+EVT-90029,Aisle 4,Floor spill,0.90,False alarm,2026-12-04 19:41:34
+EVT-90030,Yard gate,Person in vehicle lane,0.83,Confirmed,2026-12-06 01:24:24
+EVT-90031,Loading bay,No hard hat or vest,0.73,Confirmed,2026-12-10 17:26:31
+EVT-90032,Loading bay,Person in vehicle lane,0.51,False alarm,2026-12-05 10:50:31
+EVT-90033,Dock 1,Person in vehicle lane,0.86,Confirmed,2026-12-10 20:13:00
+EVT-90034,Pack line,Person in vehicle lane,0.80,Confirmed,2026-12-07 13:55:39
+EVT-90035,Aisle 4,Person in vehicle lane,0.59,False alarm,2026-12-06 20:09:31
+EVT-90036,Loading bay,Person in vehicle lane,0.46,False alarm,2026-12-05 03:50:09
+EVT-90037,Aisle 9,Forklift near-miss,0.32,False alarm,2026-12-05 13:22:01
+EVT-90038,Yard gate,Person in vehicle lane,0.45,,2026-12-08 11:26:33
+EVT-90039,Yard gate,Person in vehicle lane,0.82,Confirmed,2026-12-04 23:25:34
+EVT-90040,Yard gate,Forklift near-miss,0.67,False alarm,2026-12-08 13:21:50
+EVT-90041,Dock 1,Blocked exit,0.56,False alarm,2026-12-04 02:13:03
+EVT-90042,Aisle 9,Blocked exit,0.60,,2026-12-05 04:21:51
+EVT-90043,Loading bay,Floor spill,0.99,Confirmed,2026-12-06 06:09:09
+EVT-90044,Yard gate,Forklift near-miss,0.46,False alarm,2026-12-10 03:57:36
+EVT-90045,Dock 1,Person in vehicle lane,0.54,,2026-12-09 15:08:50
+EVT-90046,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-10 06:43:06
+EVT-90047,Yard gate,Forklift near-miss,0.39,False alarm,2026-12-07 20:12:38
+EVT-90048,Dock 1,No hard hat or vest,0.98,Confirmed,2026-12-04 12:46:36
+EVT-90049,Dock 2,Forklift near-miss,0.75,False alarm,2026-12-05 16:38:16
+EVT-90050,Aisle 9,Forklift near-miss,0.51,False alarm,2026-12-10 23:24:46
+EVT-90051,Aisle 9,Forklift near-miss,0.72,Confirmed,2026-12-04 03:30:42
+EVT-90052,Aisle 9,Forklift near-miss,0.86,Confirmed,2026-12-08 10:20:54
+EVT-90053,Yard gate,Blocked exit,0.80,Confirmed,2026-12-09 23:06:34
+EVT-90054,Yard gate,Blocked exit,0.30,False alarm,2026-12-06 04:52:39
+EVT-90055,Dock 2,Person in vehicle lane,0.63,Confirmed,2026-12-09 07:22:02
+EVT-90056,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-04 10:21:05
+EVT-90057,Pack line,Person in vehicle lane,0.42,,2026-12-06 21:37:39
+EVT-90058,Aisle 9,Person in vehicle lane,0.33,False alarm,2026-12-08 06:21:04
+EVT-90059,Aisle 9,Forklift near-miss,0.83,Confirmed,2026-12-09 08:47:30
+EVT-90060,Aisle 9,Forklift near-miss,0.53,False alarm,2026-12-07 21:02:52
+EVT-90061,Aisle 4,Floor spill,0.77,False alarm,2026-12-07 13:02:05
+EVT-90062,Loading bay,Forklift near-miss,0.64,Confirmed,2026-12-05 22:59:06
+EVT-90063,Loading bay,Forklift near-miss,0.40,False alarm,2026-12-04 18:41:06
+EVT-90064,Aisle 4,Forklift near-miss,0.58,Confirmed,2026-12-10 15:22:03
+EVT-90065,Pack line,Person in vehicle lane,0.39,False alarm,2026-12-08 14:42:14
+EVT-90066,Aisle 4,Person in vehicle lane,0.79,Confirmed,2026-12-05 11:15:55
+EVT-90067,Dock 1,Person in vehicle lane,0.44,False alarm,2026-12-10 14:05:32
+EVT-90068,Dock 2,Blocked exit,0.60,False alarm,2026-12-05 01:42:57
+EVT-90069,Loading bay,Person in vehicle lane,0.58,False alarm,2026-12-06 14:48:06
+EVT-90070,Dock 2,Blocked exit,0.48,False alarm,2026-12-10 10:10:03
+EVT-90071,Aisle 4,No hard hat or vest,0.60,False alarm,2026-12-08 04:28:37
+EVT-90072,Pack line,Forklift near-miss,0.32,False alarm,2026-12-05 01:33:20
+EVT-90073,Dock 1,Blocked exit,0.30,False alarm,2026-12-05 16:53:52
+EVT-90074,Pack line,Forklift near-miss,0.39,False alarm,2026-12-10 14:55:36
+EVT-90075,Yard gate,No hard hat or vest,0.82,Confirmed,2026-12-09 12:49:31
+EVT-90076,Dock 1,Forklift near-miss,0.69,False alarm,2026-12-07 04:52:11
+EVT-90077,Dock 2,Forklift near-miss,0.62,False alarm,2026-12-04 16:11:04
+EVT-90078,Aisle 4,Person in vehicle lane,0.42,False alarm,2026-12-10 19:23:44
+EVT-90079,Pack line,No hard hat or vest,0.47,False alarm,2026-12-09 22:32:58
+EVT-90080,Yard gate,No hard hat or vest,0.79,Confirmed,2026-12-10 21:02:39
+EVT-90081,Dock 1,Floor spill,0.62,False alarm,2026-12-07 10:54:08
+EVT-90082,Aisle 9,Person in vehicle lane,0.44,False alarm,2026-12-05 17:19:56
+EVT-90083,Aisle 4,Person in vehicle lane,0.54,False alarm,2026-12-05 16:37:44
+EVT-90084,Dock 2,Person in vehicle lane,0.55,False alarm,2026-12-09 11:04:18
+EVT-90085,Aisle 4,Floor spill,0.99,Confirmed,2026-12-05 20:28:28
+EVT-90086,Aisle 4,Person in vehicle lane,0.59,False alarm,2026-12-08 08:10:38
+EVT-90087,Dock 2,No hard hat or vest,0.95,Confirmed,2026-12-08 19:17:18
+EVT-90088,Loading bay,Person in vehicle lane,0.42,False alarm,2026-12-07 00:26:21
+EVT-90089,Dock 2,Floor spill,0.79,Confirmed,2026-12-06 20:17:13
+EVT-90090,Yard gate,Person in vehicle lane,0.56,False alarm,2026-12-10 11:17:59
+EVT-90091,Dock 2,Forklift near-miss,0.84,False alarm,2026-12-05 12:42:21
+EVT-90092,Aisle 4,Forklift near-miss,0.55,False alarm,2026-12-10 18:40:14
+EVT-90093,Aisle 9,Forklift near-miss,0.55,False alarm,2026-12-05 17:17:32
+EVT-90094,Dock 1,Forklift near-miss,0.56,Confirmed,2026-12-08 00:05:01
+EVT-90095,Dock 1,No hard hat or vest,0.66,False alarm,2026-12-08 07:37:55
+EVT-90096,Pack line,Blocked exit,0.59,Confirmed,2026-12-07 22:49:08
+EVT-90097,Yard gate,Person in vehicle lane,0.41,False alarm,2026-12-07 15:59:27
+EVT-90098,Dock 1,Forklift near-miss,0.68,False alarm,2026-12-05 15:54:30
+EVT-90099,Dock 2,Person in vehicle lane,0.63,False alarm,2026-12-05 04:34:32
+EVT-90100,Pack line,No hard hat or vest,0.72,False alarm,2026-12-06 18:59:18
+EVT-90101,Loading bay,Forklift near-miss,0.36,False alarm,2026-12-09 02:39:41
+EVT-90102,Dock 2,Person in vehicle lane,0.47,False alarm,2026-12-06 19:13:55
+EVT-90103,Dock 1,Floor spill,0.99,Confirmed,2026-12-09 05:37:15
+EVT-90104,Loading bay,Blocked exit,0.30,False alarm,2026-12-07 21:54:40
+EVT-90105,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-07 20:10:26
+EVT-90106,Pack line,Blocked exit,0.35,False alarm,2026-12-05 11:04:49
+EVT-90107,Dock 2,No hard hat or vest,0.62,False alarm,2026-12-06 04:00:29
+EVT-90108,Pack line,Forklift near-miss,0.47,False alarm,2026-12-07 09:03:55
+EVT-90109,Aisle 9,No hard hat or vest,0.72,False alarm,2026-12-08 05:26:31
+EVT-90110,Aisle 4,Forklift near-miss,0.45,,2026-12-10 07:46:24
+EVT-90111,Pack line,Forklift near-miss,0.59,Confirmed,2026-12-07 19:10:42
+EVT-90112,Dock 1,Person in vehicle lane,0.35,False alarm,2026-12-06 06:04:35
+EVT-90113,Pack line,Blocked exit,0.54,False alarm,2026-12-10 12:18:44
+EVT-90114,Yard gate,Floor spill,0.99,Confirmed,2026-12-10 23:31:41
+EVT-90115,Dock 1,No hard hat or vest,0.81,False alarm,2026-12-09 07:45:22
+EVT-90116,Dock 1,Person in vehicle lane,0.58,Confirmed,2026-12-07 15:54:44
+EVT-90117,Loading bay,Blocked exit,0.30,False alarm,2026-12-05 08:02:28
+EVT-90118,Aisle 9,Person in vehicle lane,0.30,False alarm,2026-12-07 20:51:00
+EVT-90119,Dock 2,Person in vehicle lane,0.55,Confirmed,2026-12-08 08:47:28
+EVT-90120,Aisle 9,Person in vehicle lane,0.61,Confirmed,2026-12-09 07:30:17
+EVT-90121,Loading bay,Forklift near-miss,0.48,False alarm,2026-12-07 21:53:10
+EVT-90122,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-04 01:01:16
+EVT-90123,Dock 1,Floor spill,0.63,False alarm,2026-12-09 10:52:34
+EVT-90124,Loading bay,Forklift near-miss,0.47,False alarm,2026-12-09 07:22:48
+EVT-90125,Loading bay,No hard hat or vest,0.58,False alarm,2026-12-06 21:37:06
+EVT-90126,Dock 1,Person in vehicle lane,0.41,False alarm,2026-12-10 20:53:04
+EVT-90127,Yard gate,Person in vehicle lane,0.38,False alarm,2026-12-10 00:43:34
+EVT-90128,Aisle 4,Forklift near-miss,0.91,Confirmed,2026-12-04 02:38:23
+EVT-90129,Dock 1,Person in vehicle lane,0.40,False alarm,2026-12-08 21:20:42
+EVT-90130,Aisle 4,Forklift near-miss,0.56,False alarm,2026-12-05 11:02:26
+EVT-90131,Loading bay,Person in vehicle lane,0.61,False alarm,2026-12-04 07:31:12
+EVT-90132,Pack line,Forklift near-miss,0.60,False alarm,2026-12-06 20:48:09
+EVT-90133,Dock 2,Forklift near-miss,0.78,False alarm,2026-12-09 07:27:38
+EVT-90134,Yard gate,Forklift near-miss,0.66,False alarm,2026-12-07 19:47:46
+EVT-90135,Yard gate,Floor spill,0.70,False alarm,2026-12-07 08:28:44
+EVT-90136,Dock 2,Blocked exit,0.30,False alarm,2026-12-04 00:27:57
+EVT-90137,Aisle 9,Person in vehicle lane,0.49,False alarm,2026-12-07 07:10:36
+EVT-90138,Aisle 9,Person in vehicle lane,0.33,False alarm,2026-12-06 18:56:10
+EVT-90139,Loading bay,Person in vehicle lane,0.77,Confirmed,2026-12-06 11:20:15
+EVT-90140,Pack line,Person in vehicle lane,0.38,False alarm,2026-12-08 15:38:46
+EVT-90141,Dock 2,Forklift near-miss,0.78,False alarm,2026-12-05 14:38:02
+EVT-90142,Loading bay,No hard hat or vest,0.50,False alarm,2026-12-06 18:28:56
+EVT-90143,Aisle 4,Person in vehicle lane,0.58,Confirmed,2026-12-05 08:44:40
+EVT-90144,Pack line,Forklift near-miss,0.49,False alarm,2026-12-10 17:31:32
+EVT-90145,Loading bay,Person in vehicle lane,0.60,,2026-12-10 16:01:29
+EVT-90146,Yard gate,Person in vehicle lane,0.72,,2026-12-10 19:03:06
+EVT-90147,Loading bay,Blocked exit,0.47,Confirmed,2026-12-09 19:59:30
+EVT-90148,Loading bay,Person in vehicle lane,0.51,False alarm,2026-12-04 11:34:00
+EVT-90149,Dock 1,Person in vehicle lane,0.75,Confirmed,2026-12-08 15:45:16
+EVT-90150,Yard gate,Forklift near-miss,0.64,False alarm,2026-12-10 16:48:12
+EVT-90151,Aisle 9,Person in vehicle lane,0.61,False alarm,2026-12-10 15:47:56
+EVT-90152,Dock 2,Blocked exit,0.45,False alarm,2026-12-05 03:20:39
+EVT-90153,Pack line,Floor spill,0.81,Confirmed,2026-12-06 02:12:00
+EVT-90154,Dock 1,No hard hat or vest,0.58,False alarm,2026-12-05 09:42:07
+EVT-90155,Dock 1,Person in vehicle lane,0.68,Confirmed,2026-12-06 08:51:05
+EVT-90156,Yard gate,Floor spill,0.78,False alarm,2026-12-08 00:14:53
+EVT-90157,Aisle 4,Floor spill,0.99,Confirmed,2026-12-06 21:03:20
+EVT-90158,Yard gate,Forklift near-miss,0.51,False alarm,2026-12-08 02:29:04
+EVT-90159,Loading bay,No hard hat or vest,0.71,Confirmed,2026-12-04 12:56:12
+EVT-90160,Loading bay,Floor spill,0.99,Confirmed,2026-12-04 21:09:48
+EVT-90161,Dock 1,Blocked exit,0.39,False alarm,2026-12-07 19:07:07
+EVT-90162,Aisle 4,Person in vehicle lane,0.53,Confirmed,2026-12-06 08:51:53
+EVT-90163,Dock 1,Person in vehicle lane,0.86,Confirmed,2026-12-05 00:14:37
+EVT-90164,Aisle 4,Blocked exit,0.30,,2026-12-07 15:11:52
+EVT-90165,Pack line,Blocked exit,0.46,False alarm,2026-12-05 22:35:04
+EVT-90166,Yard gate,Person in vehicle lane,0.32,False alarm,2026-12-08 03:30:41
+EVT-90167,Pack line,Person in vehicle lane,0.49,False alarm,2026-12-08 09:10:19
+EVT-90168,Pack line,Person in vehicle lane,0.82,Confirmed,2026-12-05 12:48:47
+EVT-90169,Dock 1,Person in vehicle lane,0.34,False alarm,2026-12-07 20:48:39
+EVT-90170,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-05 05:11:16
+EVT-90171,Yard gate,Blocked exit,0.39,False alarm,2026-12-08 21:55:24
+EVT-90172,Aisle 9,Person in vehicle lane,0.55,False alarm,2026-12-06 06:30:37
+EVT-90173,Loading bay,Floor spill,0.52,False alarm,2026-12-06 07:39:09
+EVT-90174,Yard gate,Forklift near-miss,0.34,False alarm,2026-12-04 10:40:12
+EVT-90175,Aisle 4,Person in vehicle lane,0.55,Confirmed,2026-12-10 18:49:17
+EVT-90176,Loading bay,Forklift near-miss,0.69,False alarm,2026-12-05 20:50:10
+EVT-90177,Aisle 4,Person in vehicle lane,0.38,,2026-12-07 14:25:26
+EVT-90178,Aisle 4,Person in vehicle lane,0.63,False alarm,2026-12-10 19:08:49
+EVT-90179,Yard gate,Forklift near-miss,0.88,,2026-12-05 10:05:22
+EVT-90180,Aisle 9,Person in vehicle lane,0.85,,2026-12-08 16:50:24
+EVT-90181,Yard gate,Person in vehicle lane,0.58,Confirmed,2026-12-07 07:10:52
+EVT-90182,Yard gate,Person in vehicle lane,0.48,False alarm,2026-12-05 10:20:46
+EVT-90183,Dock 2,Forklift near-miss,0.64,False alarm,2026-12-07 02:35:13
+EVT-90184,Loading bay,Person in vehicle lane,0.81,Confirmed,2026-12-08 16:27:57
+EVT-90185,Yard gate,Person in vehicle lane,0.62,False alarm,2026-12-05 15:54:54
+EVT-90186,Dock 1,No hard hat or vest,0.81,Confirmed,2026-12-08 04:39:14
+EVT-90187,Yard gate,Forklift near-miss,0.66,Confirmed,2026-12-04 14:09:24
+EVT-90188,Dock 1,Forklift near-miss,0.68,False alarm,2026-12-10 08:57:10
+EVT-90189,Loading bay,Person in vehicle lane,0.76,Confirmed,2026-12-09 22:07:56
+EVT-90190,Yard gate,No hard hat or vest,0.68,False alarm,2026-12-05 05:43:55
+EVT-90191,Aisle 9,Person in vehicle lane,0.38,False alarm,2026-12-07 11:52:44
+EVT-90192,Yard gate,Forklift near-miss,0.71,Confirmed,2026-12-04 08:38:57
+EVT-90193,Yard gate,No hard hat or vest,0.88,Confirmed,2026-12-10 16:22:23
+EVT-90194,Loading bay,Forklift near-miss,0.59,False alarm,2026-12-07 07:53:54
+EVT-90195,Dock 1,No hard hat or vest,0.95,Confirmed,2026-12-07 15:49:16
+EVT-90196,Yard gate,Forklift near-miss,0.67,Confirmed,2026-12-06 17:44:08
+EVT-90197,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 20:53:33
+EVT-90198,Pack line,Person in vehicle lane,0.31,False alarm,2026-12-09 16:53:58
+EVT-90199,Yard gate,Person in vehicle lane,0.33,False alarm,2026-12-04 17:37:26
+EVT-90200,Loading bay,Forklift near-miss,0.45,False alarm,2026-12-04 21:50:32
+EVT-90201,Yard gate,Person in vehicle lane,0.69,Confirmed,2026-12-06 14:30:37
+EVT-90202,Aisle 9,Person in vehicle lane,0.52,Confirmed,2026-12-05 21:18:26
+EVT-90203,Yard gate,Person in vehicle lane,0.78,Confirmed,2026-12-07 09:20:46
+EVT-90204,Aisle 4,Person in vehicle lane,0.43,False alarm,2026-12-06 09:08:41
+EVT-90205,Aisle 9,No hard hat or vest,0.99,Confirmed,2026-12-09 14:08:38
+EVT-90206,Dock 1,No hard hat or vest,0.59,False alarm,2026-12-08 00:06:04
+EVT-90207,Pack line,Person in vehicle lane,0.58,False alarm,2026-12-08 10:37:19
+EVT-90208,Yard gate,Forklift near-miss,0.62,False alarm,2026-12-07 11:26:05
+EVT-90209,Pack line,Floor spill,0.88,,2026-12-04 10:02:14
+EVT-90210,Dock 1,Floor spill,0.77,False alarm,2026-12-06 07:28:26
+EVT-90211,Aisle 4,Blocked exit,0.30,False alarm,2026-12-09 22:27:00
+EVT-90212,Aisle 4,Blocked exit,0.60,,2026-12-04 15:34:25
+EVT-90213,Pack line,Floor spill,0.78,Confirmed,2026-12-09 09:07:01
+EVT-90214,Aisle 9,Forklift near-miss,0.71,Confirmed,2026-12-09 20:53:32
+EVT-90215,Aisle 4,Forklift near-miss,0.66,Confirmed,2026-12-06 22:01:07
+EVT-90216,Aisle 9,Forklift near-miss,0.37,False alarm,2026-12-07 08:20:33
+EVT-90217,Loading bay,Forklift near-miss,0.51,False alarm,2026-12-06 05:23:32
+EVT-90218,Loading bay,Forklift near-miss,0.87,Confirmed,2026-12-08 03:14:53
+EVT-90219,Loading bay,Person in vehicle lane,0.40,False alarm,2026-12-05 09:12:04
+EVT-90220,Aisle 9,Floor spill,0.78,Confirmed,2026-12-10 22:11:29
+EVT-90221,Aisle 9,No hard hat or vest,0.99,Confirmed,2026-12-07 19:05:05
+EVT-90222,Yard gate,Person in vehicle lane,0.55,,2026-12-07 14:54:14
+EVT-90223,Aisle 9,Forklift near-miss,0.67,Confirmed,2026-12-05 05:02:45
+EVT-90224,Yard gate,Person in vehicle lane,0.40,,2026-12-10 04:18:07
+EVT-90225,Loading bay,Floor spill,0.65,False alarm,2026-12-10 20:52:35
+EVT-90226,Yard gate,Person in vehicle lane,0.54,Confirmed,2026-12-05 05:52:54
+EVT-90227,Dock 1,Forklift near-miss,0.40,False alarm,2026-12-06 00:30:31
+EVT-90228,Loading bay,Person in vehicle lane,0.35,False alarm,2026-12-09 02:32:43
+EVT-90229,Aisle 9,Blocked exit,0.30,,2026-12-09 20:08:43
+EVT-90230,Pack line,Person in vehicle lane,0.40,False alarm,2026-12-08 03:32:09
+EVT-90231,Dock 2,Forklift near-miss,0.68,False alarm,2026-12-04 11:21:44
+EVT-90232,Aisle 9,Person in vehicle lane,0.40,,2026-12-06 08:30:49
+EVT-90233,Loading bay,Floor spill,0.99,Confirmed,2026-12-10 20:17:04
+EVT-90234,Dock 1,Person in vehicle lane,0.68,Confirmed,2026-12-04 02:28:07
+EVT-90235,Pack line,Blocked exit,0.30,False alarm,2026-12-05 11:36:08
+EVT-90236,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-10 10:20:09
+EVT-90237,Aisle 4,No hard hat or vest,0.82,Confirmed,2026-12-07 02:59:09
+EVT-90238,Pack line,Person in vehicle lane,0.68,Confirmed,2026-12-06 02:11:43
+EVT-90239,Pack line,Blocked exit,0.43,False alarm,2026-12-07 06:03:49
+EVT-90240,Dock 1,Floor spill,0.99,Confirmed,2026-12-09 21:18:56
+EVT-90241,Yard gate,Floor spill,0.99,Confirmed,2026-12-07 12:16:51
+EVT-90242,Aisle 4,Floor spill,0.99,,2026-12-07 12:48:44
+EVT-90243,Aisle 9,Forklift near-miss,0.69,,2026-12-08 23:45:49
+EVT-90244,Pack line,Blocked exit,0.60,False alarm,2026-12-09 11:05:22
+EVT-90245,Loading bay,Person in vehicle lane,0.42,False alarm,2026-12-07 17:52:16
+EVT-90246,Yard gate,No hard hat or vest,0.97,Confirmed,2026-12-09 21:27:47
+EVT-90247,Dock 1,Forklift near-miss,0.61,False alarm,2026-12-09 11:37:14
+EVT-90248,Pack line,Person in vehicle lane,0.62,False alarm,2026-12-06 06:43:03
+EVT-90249,Loading bay,Person in vehicle lane,0.71,,2026-12-10 09:55:06
+EVT-90250,Aisle 4,No hard hat or vest,0.59,False alarm,2026-12-07 03:32:21
+EVT-90251,Aisle 9,Blocked exit,0.56,Confirmed,2026-12-05 15:59:55
+EVT-90252,Aisle 4,Forklift near-miss,0.58,False alarm,2026-12-07 18:36:37
+EVT-90253,Pack line,Person in vehicle lane,0.42,False alarm,2026-12-10 12:51:26
+EVT-90254,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 21:42:05
+EVT-90255,Dock 1,Person in vehicle lane,0.39,False alarm,2026-12-06 14:58:09
+EVT-90256,Aisle 9,Forklift near-miss,0.45,False alarm,2026-12-10 00:21:58
+EVT-90257,Dock 1,No hard hat or vest,0.71,False alarm,2026-12-10 07:53:15
+EVT-90258,Yard gate,Floor spill,0.58,False alarm,2026-12-04 21:42:43
+EVT-90259,Dock 1,Blocked exit,0.30,False alarm,2026-12-08 20:09:17
+EVT-90260,Yard gate,No hard hat or vest,0.99,Confirmed,2026-12-07 07:12:32
+EVT-90261,Pack line,Person in vehicle lane,0.85,Confirmed,2026-12-05 22:49:12
+EVT-90262,Dock 1,Person in vehicle lane,0.45,False alarm,2026-12-09 19:07:15
+EVT-90263,Aisle 4,Forklift near-miss,0.37,False alarm,2026-12-07 20:50:08
+EVT-90264,Aisle 4,Person in vehicle lane,0.52,Confirmed,2026-12-07 21:52:57
+EVT-90265,Loading bay,Blocked exit,0.41,False alarm,2026-12-05 06:13:02
+EVT-90266,Loading bay,Person in vehicle lane,0.52,Confirmed,2026-12-09 11:39:18
+EVT-90267,Dock 2,No hard hat or vest,0.83,Confirmed,2026-12-08 02:54:57
+EVT-90268,Dock 2,Forklift near-miss,0.69,False alarm,2026-12-09 06:26:58
+EVT-90269,Loading bay,Forklift near-miss,0.33,False alarm,2026-12-09 09:30:43
+EVT-90270,Aisle 4,Forklift near-miss,0.64,False alarm,2026-12-10 02:06:58
+EVT-90271,Aisle 4,Forklift near-miss,0.64,False alarm,2026-12-08 20:21:32
+EVT-90272,Yard gate,Person in vehicle lane,0.55,,2026-12-07 11:04:03
+EVT-90273,Pack line,Forklift near-miss,0.67,Confirmed,2026-12-06 18:42:14
+EVT-90274,Aisle 4,Person in vehicle lane,0.60,False alarm,2026-12-10 06:53:13
+EVT-90275,Aisle 4,Floor spill,0.79,False alarm,2026-12-04 11:33:45
+EVT-90276,Loading bay,Person in vehicle lane,0.38,False alarm,2026-12-10 04:22:30
+EVT-90277,Yard gate,Floor spill,0.73,False alarm,2026-12-05 03:05:56
+EVT-90278,Loading bay,Floor spill,0.83,False alarm,2026-12-04 09:35:19
+EVT-90279,Dock 2,Forklift near-miss,0.72,False alarm,2026-12-06 05:31:46
+EVT-90280,Pack line,Person in vehicle lane,0.77,Confirmed,2026-12-07 09:33:46
+EVT-90281,Yard gate,Person in vehicle lane,0.86,Confirmed,2026-12-09 19:14:30
+EVT-90282,Loading bay,No hard hat or vest,0.74,False alarm,2026-12-04 12:58:44
+EVT-90283,Aisle 4,Person in vehicle lane,0.57,False alarm,2026-12-07 15:21:53
+EVT-90284,Pack line,Floor spill,0.72,False alarm,2026-12-09 18:09:53
+EVT-90285,Pack line,Forklift near-miss,0.41,False alarm,2026-12-05 09:09:44
+EVT-90286,Dock 2,Person in vehicle lane,0.77,Confirmed,2026-12-08 15:43:18
+EVT-90287,Dock 1,No hard hat or vest,0.79,Confirmed,2026-12-06 19:50:38
+EVT-90288,Loading bay,Blocked exit,0.55,,2026-12-06 07:32:32
+EVT-90289,Pack line,Person in vehicle lane,0.52,Confirmed,2026-12-10 22:16:42
+EVT-90290,Dock 2,Floor spill,0.82,Confirmed,2026-12-05 02:33:46
+EVT-90291,Dock 2,No hard hat or vest,0.77,False alarm,2026-12-08 15:08:16
+EVT-90292,Dock 1,No hard hat or vest,0.60,False alarm,2026-12-09 00:20:13
+EVT-90293,Aisle 9,No hard hat or vest,0.92,Confirmed,2026-12-09 18:50:55
+EVT-90294,Aisle 4,Person in vehicle lane,0.40,False alarm,2026-12-10 03:45:52
+EVT-90295,Yard gate,Person in vehicle lane,0.41,False alarm,2026-12-06 05:08:56
+EVT-90296,Dock 1,No hard hat or vest,0.71,,2026-12-09 09:49:53
+EVT-90297,Loading bay,Person in vehicle lane,0.66,Confirmed,2026-12-06 07:22:25
+EVT-90298,Aisle 4,Person in vehicle lane,0.58,False alarm,2026-12-05 07:05:47
+EVT-90299,Aisle 4,Forklift near-miss,0.62,,2026-12-07 23:42:11
+EVT-90300,Dock 1,Floor spill,0.64,False alarm,2026-12-05 20:57:01
+EVT-90301,Yard gate,Floor spill,0.85,False alarm,2026-12-10 00:48:04
+EVT-90302,Pack line,Blocked exit,0.58,False alarm,2026-12-08 04:20:36
+EVT-90303,Dock 2,Blocked exit,0.30,False alarm,2026-12-10 11:00:20
+EVT-90304,Loading bay,Forklift near-miss,0.51,False alarm,2026-12-06 19:57:23
+EVT-90305,Yard gate,Blocked exit,0.40,,2026-12-07 03:10:10
+EVT-90306,Yard gate,Floor spill,0.99,,2026-12-08 11:42:47
+EVT-90307,Aisle 9,Floor spill,0.88,False alarm,2026-12-04 23:04:07
+EVT-90308,Aisle 9,Person in vehicle lane,0.70,Confirmed,2026-12-04 03:41:25
+EVT-90309,Aisle 4,Forklift near-miss,0.83,Confirmed,2026-12-09 17:02:23
+EVT-90310,Yard gate,Forklift near-miss,0.78,Confirmed,2026-12-04 07:18:28
+EVT-90311,Loading bay,Floor spill,0.91,,2026-12-05 10:26:46
+EVT-90312,Yard gate,Floor spill,0.57,False alarm,2026-12-05 10:19:53
+EVT-90313,Yard gate,Person in vehicle lane,0.46,False alarm,2026-12-08 10:19:35
+EVT-90314,Loading bay,No hard hat or vest,0.99,Confirmed,2026-12-07 00:14:11
+EVT-90315,Aisle 4,No hard hat or vest,0.64,,2026-12-07 16:34:08
+EVT-90316,Aisle 4,Floor spill,0.99,Confirmed,2026-12-04 18:47:53
+EVT-90317,Pack line,Blocked exit,0.35,False alarm,2026-12-07 21:15:13
+EVT-90318,Dock 2,Blocked exit,0.60,False alarm,2026-12-08 20:19:41
+EVT-90319,Aisle 4,Person in vehicle lane,0.57,False alarm,2026-12-05 10:12:29
+EVT-90320,Dock 1,Person in vehicle lane,0.86,Confirmed,2026-12-10 16:30:25
+EVT-90321,Pack line,Forklift near-miss,0.33,False alarm,2026-12-09 01:42:02
+EVT-90322,Aisle 9,Person in vehicle lane,0.60,False alarm,2026-12-07 16:13:13
+EVT-90323,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-06 02:42:08
+EVT-90324,Yard gate,No hard hat or vest,0.73,False alarm,2026-12-08 12:33:34
+EVT-90325,Dock 2,Forklift near-miss,0.70,Confirmed,2026-12-10 22:36:19
+EVT-90326,Yard gate,Person in vehicle lane,0.31,False alarm,2026-12-05 14:34:42
+EVT-90327,Aisle 4,No hard hat or vest,0.49,False alarm,2026-12-04 10:05:51
+EVT-90328,Dock 1,Floor spill,0.90,Confirmed,2026-12-04 04:28:44
+EVT-90329,Yard gate,Forklift near-miss,0.50,False alarm,2026-12-07 17:17:49
+EVT-90330,Dock 1,Person in vehicle lane,0.79,Confirmed,2026-12-10 17:26:15
+EVT-90331,Dock 2,Blocked exit,0.30,False alarm,2026-12-08 03:08:20
+EVT-90332,Aisle 9,No hard hat or vest,0.47,False alarm,2026-12-04 10:04:34
+EVT-90333,Yard gate,Person in vehicle lane,0.64,,2026-12-07 06:45:57
+EVT-90334,Yard gate,Person in vehicle lane,0.74,Confirmed,2026-12-06 13:10:11
+EVT-90335,Aisle 9,Forklift near-miss,0.77,Confirmed,2026-12-06 14:57:23
+EVT-90336,Yard gate,No hard hat or vest,0.90,Confirmed,2026-12-08 05:40:21
+EVT-90337,Loading bay,Person in vehicle lane,0.50,False alarm,2026-12-09 14:20:28
+EVT-90338,Pack line,Forklift near-miss,0.92,Confirmed,2026-12-09 00:13:09
+EVT-90339,Pack line,Forklift near-miss,0.33,False alarm,2026-12-09 22:35:20
+EVT-90340,Dock 1,Blocked exit,0.30,False alarm,2026-12-06 15:14:08
+EVT-90341,Loading bay,No hard hat or vest,0.84,,2026-12-06 11:27:41
+EVT-90342,Aisle 4,Person in vehicle lane,0.54,False alarm,2026-12-08 20:14:53
+EVT-90343,Aisle 4,Person in vehicle lane,0.44,False alarm,2026-12-10 14:20:38
+EVT-90344,Dock 2,Person in vehicle lane,0.30,,2026-12-09 03:03:14
+EVT-90345,Pack line,Person in vehicle lane,0.60,False alarm,2026-12-10 04:09:41
+EVT-90346,Aisle 4,No hard hat or vest,0.47,False alarm,2026-12-10 22:50:49
+EVT-90347,Yard gate,Person in vehicle lane,0.60,False alarm,2026-12-08 21:13:17
+EVT-90348,Loading bay,Forklift near-miss,0.39,False alarm,2026-12-07 04:36:44
+EVT-90349,Loading bay,Forklift near-miss,0.62,False alarm,2026-12-05 12:14:47
+EVT-90350,Aisle 9,No hard hat or vest,0.78,Confirmed,2026-12-06 11:54:49
+EVT-90351,Yard gate,Person in vehicle lane,0.81,Confirmed,2026-12-09 21:56:43
+EVT-90352,Yard gate,Forklift near-miss,0.67,,2026-12-04 04:27:58
+EVT-90353,Dock 2,Blocked exit,0.41,False alarm,2026-12-10 11:35:57
+EVT-90354,Aisle 9,Person in vehicle lane,0.33,False alarm,2026-12-04 05:10:45
+EVT-90355,Aisle 4,Forklift near-miss,0.94,Confirmed,2026-12-09 07:35:33
+EVT-90356,Loading bay,Floor spill,0.61,False alarm,2026-12-08 05:50:08
+EVT-90357,Aisle 9,Floor spill,0.78,False alarm,2026-12-07 06:31:53
+EVT-90358,Pack line,Person in vehicle lane,0.54,False alarm,2026-12-09 18:24:45
+EVT-90359,Dock 1,Forklift near-miss,0.54,False alarm,2026-12-08 11:12:58
+EVT-90360,Yard gate,Blocked exit,0.55,False alarm,2026-12-08 08:47:08
+EVT-90361,Dock 1,Person in vehicle lane,0.62,False alarm,2026-12-06 12:04:55
+EVT-90362,Loading bay,Floor spill,0.88,,2026-12-08 20:39:30
+EVT-90363,Dock 2,Person in vehicle lane,0.34,False alarm,2026-12-06 06:07:42
+EVT-90364,Aisle 4,Person in vehicle lane,0.38,False alarm,2026-12-05 01:13:36
+EVT-90365,Dock 2,Floor spill,0.67,False alarm,2026-12-07 21:17:44
+EVT-90366,Dock 2,Person in vehicle lane,0.42,False alarm,2026-12-09 02:01:07
+EVT-90367,Aisle 4,Forklift near-miss,0.31,False alarm,2026-12-06 19:29:05
+EVT-90368,Aisle 9,Person in vehicle lane,0.30,False alarm,2026-12-07 19:21:28
+EVT-90369,Aisle 4,Person in vehicle lane,0.33,False alarm,2026-12-09 18:54:23
+EVT-90370,Loading bay,Forklift near-miss,0.44,False alarm,2026-12-07 08:59:39
+EVT-90371,Aisle 4,Blocked exit,0.30,False alarm,2026-12-08 11:56:12
+EVT-90372,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-10 03:26:51
+EVT-90373,Loading bay,Floor spill,0.66,False alarm,2026-12-09 10:11:37
+EVT-90374,Loading bay,Person in vehicle lane,0.77,Confirmed,2026-12-06 18:29:56
+EVT-90375,Dock 1,Forklift near-miss,0.69,Confirmed,2026-12-08 03:50:26
+EVT-90376,Dock 2,No hard hat or vest,0.95,Confirmed,2026-12-04 08:19:22
+EVT-90377,Pack line,Forklift near-miss,0.42,False alarm,2026-12-10 09:19:47
+EVT-90378,Aisle 4,Person in vehicle lane,0.75,Confirmed,2026-12-09 11:30:13
+EVT-90379,Dock 2,Person in vehicle lane,0.39,False alarm,2026-12-06 22:47:48
+EVT-90380,Pack line,Forklift near-miss,0.37,False alarm,2026-12-05 07:51:10
+EVT-90381,Pack line,Floor spill,0.99,Confirmed,2026-12-07 21:23:30
+EVT-90382,Yard gate,Person in vehicle lane,0.53,False alarm,2026-12-08 11:23:12
+EVT-90383,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-08 18:16:44
+EVT-90384,Loading bay,Forklift near-miss,0.57,False alarm,2026-12-06 18:44:53
+EVT-90385,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 14:58:41
+EVT-90386,Dock 2,Forklift near-miss,0.62,False alarm,2026-12-08 22:43:12
+EVT-90387,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-08 19:18:21
+EVT-90388,Aisle 9,Floor spill,0.95,Confirmed,2026-12-10 00:38:02
+EVT-90389,Yard gate,Person in vehicle lane,0.52,False alarm,2026-12-06 02:12:10
+EVT-90390,Dock 2,Blocked exit,0.55,False alarm,2026-12-04 06:56:40
+EVT-90391,Pack line,Forklift near-miss,0.64,Confirmed,2026-12-10 20:51:40
+EVT-90392,Dock 1,Blocked exit,0.47,False alarm,2026-12-09 19:38:17
+EVT-90393,Aisle 9,Blocked exit,0.30,False alarm,2026-12-09 00:05:29
+EVT-90394,Dock 2,Forklift near-miss,0.72,False alarm,2026-12-10 02:59:29
+EVT-90395,Aisle 9,Person in vehicle lane,0.62,,2026-12-08 09:22:42
+EVT-90396,Yard gate,Person in vehicle lane,0.33,False alarm,2026-12-06 19:00:39
+EVT-90397,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-07 06:20:58
+EVT-90398,Yard gate,No hard hat or vest,0.72,,2026-12-07 22:31:24
+EVT-90399,Yard gate,No hard hat or vest,0.95,Confirmed,2026-12-04 04:03:10
+EVT-90400,Aisle 9,Forklift near-miss,0.32,,2026-12-10 20:17:10
+EVT-90401,Pack line,No hard hat or vest,0.61,False alarm,2026-12-09 13:30:02
+EVT-90402,Pack line,Person in vehicle lane,0.59,False alarm,2026-12-06 16:52:47
+EVT-90403,Dock 1,Blocked exit,0.43,False alarm,2026-12-09 15:23:02
+EVT-90404,Yard gate,Floor spill,0.88,False alarm,2026-12-06 05:23:20
+EVT-90405,Pack line,Person in vehicle lane,0.50,False alarm,2026-12-06 09:45:37
+EVT-90406,Aisle 9,Forklift near-miss,0.59,False alarm,2026-12-08 04:33:01
+EVT-90407,Yard gate,Forklift near-miss,0.55,False alarm,2026-12-09 15:49:43
+EVT-90408,Dock 2,Forklift near-miss,0.83,False alarm,2026-12-06 01:56:09
+EVT-90409,Dock 1,Person in vehicle lane,0.76,Confirmed,2026-12-09 17:32:12
+EVT-90410,Aisle 4,Forklift near-miss,0.62,,2026-12-04 09:33:09
+EVT-90411,Aisle 9,Person in vehicle lane,0.42,False alarm,2026-12-07 10:54:27
+EVT-90412,Dock 1,No hard hat or vest,0.52,False alarm,2026-12-06 18:05:51
+EVT-90413,Pack line,Forklift near-miss,0.85,,2026-12-08 14:05:24
+EVT-90414,Dock 2,No hard hat or vest,0.50,False alarm,2026-12-10 19:38:11
+EVT-90415,Dock 1,No hard hat or vest,0.78,False alarm,2026-12-04 16:47:47
+EVT-90416,Aisle 9,Blocked exit,0.31,,2026-12-07 22:13:43
+EVT-90417,Yard gate,Blocked exit,0.56,False alarm,2026-12-06 09:11:12
+EVT-90418,Yard gate,Forklift near-miss,0.31,False alarm,2026-12-09 14:52:57
+EVT-90419,Dock 1,Forklift near-miss,0.52,False alarm,2026-12-06 02:46:25
+EVT-90420,Loading bay,Person in vehicle lane,0.83,,2026-12-05 18:40:23
+EVT-90421,Dock 2,Forklift near-miss,0.85,False alarm,2026-12-09 12:21:28
+EVT-90422,Dock 1,Person in vehicle lane,0.62,Confirmed,2026-12-09 00:51:25
+EVT-90423,Yard gate,Person in vehicle lane,0.34,False alarm,2026-12-10 18:04:28
+EVT-90424,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-04 22:53:36
+EVT-90425,Dock 1,Forklift near-miss,0.57,False alarm,2026-12-07 00:57:21
+EVT-90426,Loading bay,Forklift near-miss,0.65,Confirmed,2026-12-10 20:08:24
+EVT-90427,Aisle 4,Floor spill,0.77,False alarm,2026-12-08 17:43:23
+EVT-90428,Pack line,Person in vehicle lane,0.70,Confirmed,2026-12-10 20:57:12
+EVT-90429,Loading bay,Blocked exit,0.39,False alarm,2026-12-09 04:48:36
+EVT-90430,Loading bay,Floor spill,0.99,Confirmed,2026-12-05 06:17:36
+EVT-90431,Aisle 9,Forklift near-miss,0.52,False alarm,2026-12-09 07:46:15
+EVT-90432,Pack line,Person in vehicle lane,0.59,Confirmed,2026-12-09 07:03:23
+EVT-90433,Yard gate,Person in vehicle lane,0.63,False alarm,2026-12-07 06:04:30
+EVT-90434,Aisle 9,Forklift near-miss,0.40,False alarm,2026-12-06 15:29:01
+EVT-90435,Loading bay,Blocked exit,0.48,,2026-12-04 00:01:02
+EVT-90436,Dock 1,Person in vehicle lane,0.42,False alarm,2026-12-09 14:45:45
+EVT-90437,Dock 2,Floor spill,0.50,False alarm,2026-12-06 15:43:18
+EVT-90438,Yard gate,Person in vehicle lane,0.54,False alarm,2026-12-05 20:40:38
+EVT-90439,Yard gate,Blocked exit,0.30,False alarm,2026-12-10 02:48:29
+EVT-90440,Aisle 9,Blocked exit,0.30,,2026-12-05 22:14:27
+EVT-90441,Dock 1,Forklift near-miss,0.45,False alarm,2026-12-07 23:33:46
+EVT-90442,Aisle 4,Forklift near-miss,0.53,False alarm,2026-12-04 22:18:32
+EVT-90443,Loading bay,Forklift near-miss,0.82,Confirmed,2026-12-06 13:17:48
+EVT-90444,Aisle 4,Blocked exit,0.49,False alarm,2026-12-08 00:33:06
+EVT-90445,Dock 2,Floor spill,0.90,,2026-12-07 22:53:17
+EVT-90446,Loading bay,Person in vehicle lane,0.38,False alarm,2026-12-04 10:37:11
+EVT-90447,Dock 2,No hard hat or vest,0.85,Confirmed,2026-12-10 14:27:51
+EVT-90448,Loading bay,Blocked exit,0.30,,2026-12-06 04:17:02
+EVT-90449,Dock 2,Floor spill,0.79,Confirmed,2026-12-06 05:01:46
+EVT-90450,Aisle 9,Forklift near-miss,0.76,Confirmed,2026-12-07 17:03:28
+EVT-90451,Aisle 4,No hard hat or vest,0.90,Confirmed,2026-12-06 01:17:58
+EVT-90452,Yard gate,Person in vehicle lane,0.76,Confirmed,2026-12-04 21:09:04
+EVT-90453,Aisle 4,Floor spill,0.82,Confirmed,2026-12-09 10:57:34
+EVT-90454,Dock 1,Blocked exit,0.34,False alarm,2026-12-10 12:06:59
+EVT-90455,Yard gate,Person in vehicle lane,0.38,False alarm,2026-12-10 20:20:40
+EVT-90456,Dock 1,Person in vehicle lane,0.58,False alarm,2026-12-10 11:35:12
+EVT-90457,Aisle 4,Floor spill,0.80,False alarm,2026-12-09 14:36:04
+EVT-90458,Aisle 4,Floor spill,0.99,Confirmed,2026-12-06 12:22:05
+EVT-90459,Yard gate,Person in vehicle lane,0.58,False alarm,2026-12-09 23:12:03
+EVT-90460,Aisle 4,Person in vehicle lane,0.86,,2026-12-09 16:00:12
+EVT-90461,Loading bay,Blocked exit,0.54,False alarm,2026-12-05 09:21:46
+EVT-90462,Yard gate,Forklift near-miss,0.38,False alarm,2026-12-09 02:39:58
+EVT-90463,Dock 2,Person in vehicle lane,0.49,False alarm,2026-12-10 20:26:57
+EVT-90464,Pack line,Floor spill,0.79,,2026-12-05 09:12:57
+EVT-90465,Dock 1,Floor spill,0.76,Confirmed,2026-12-06 18:40:17
+EVT-90466,Aisle 9,Person in vehicle lane,0.74,Confirmed,2026-12-09 04:18:50
+EVT-90467,Aisle 4,Person in vehicle lane,0.57,Confirmed,2026-12-08 08:49:14
+EVT-90468,Aisle 9,Forklift near-miss,0.44,False alarm,2026-12-07 04:20:10
+EVT-90469,Aisle 9,Blocked exit,0.30,False alarm,2026-12-09 15:28:23
+EVT-90470,Pack line,Person in vehicle lane,0.86,Confirmed,2026-12-05 07:36:36
+EVT-90471,Dock 1,Person in vehicle lane,0.69,,2026-12-07 18:05:35
+EVT-90472,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-05 06:32:15
+EVT-90473,Aisle 4,Person in vehicle lane,0.38,False alarm,2026-12-10 10:42:29
+EVT-90474,Loading bay,No hard hat or vest,0.99,Confirmed,2026-12-07 09:04:34
+EVT-90475,Aisle 4,No hard hat or vest,0.96,Confirmed,2026-12-09 01:26:25
+EVT-90476,Loading bay,No hard hat or vest,0.67,False alarm,2026-12-10 21:47:28
+EVT-90477,Dock 1,Floor spill,0.99,Confirmed,2026-12-07 13:35:53
+EVT-90478,Yard gate,Blocked exit,0.58,Confirmed,2026-12-04 09:49:10
+EVT-90479,Loading bay,Forklift near-miss,0.61,False alarm,2026-12-10 06:23:12
+EVT-90480,Aisle 4,No hard hat or vest,0.92,Confirmed,2026-12-04 08:41:34
+EVT-90481,Aisle 9,Person in vehicle lane,0.51,False alarm,2026-12-04 18:13:04
+EVT-90482,Aisle 9,Forklift near-miss,0.53,False alarm,2026-12-10 14:50:43
+EVT-90483,Aisle 4,Person in vehicle lane,0.56,False alarm,2026-12-05 13:37:57
+EVT-90484,Yard gate,Person in vehicle lane,0.38,False alarm,2026-12-10 22:14:38
+EVT-90485,Dock 1,Forklift near-miss,0.51,,2026-12-07 08:29:40
+EVT-90486,Dock 2,Floor spill,0.99,Confirmed,2026-12-08 03:34:04
+EVT-90487,Aisle 4,Forklift near-miss,0.89,Confirmed,2026-12-05 07:36:03
+EVT-90488,Pack line,No hard hat or vest,0.78,Confirmed,2026-12-06 09:57:28
+EVT-90489,Loading bay,Forklift near-miss,0.46,False alarm,2026-12-06 01:15:22
+EVT-90490,Aisle 9,Person in vehicle lane,0.35,False alarm,2026-12-07 03:46:13
+EVT-90491,Aisle 4,Person in vehicle lane,0.63,False alarm,2026-12-08 05:54:49
+EVT-90492,Dock 1,Floor spill,0.99,Confirmed,2026-12-04 00:15:40
+EVT-90493,Dock 1,Floor spill,0.95,Confirmed,2026-12-09 10:12:35
+EVT-90494,Dock 1,Person in vehicle lane,0.73,Confirmed,2026-12-04 11:50:47
+EVT-90495,Dock 1,Blocked exit,0.55,False alarm,2026-12-06 01:26:03
+EVT-90496,Loading bay,Forklift near-miss,0.84,Confirmed,2026-12-05 20:06:30
+EVT-90497,Loading bay,Floor spill,0.99,Confirmed,2026-12-08 13:33:01
+EVT-90498,Pack line,Blocked exit,0.30,False alarm,2026-12-06 07:08:28
+EVT-90499,Yard gate,No hard hat or vest,0.80,False alarm,2026-12-07 23:11:48
+EVT-90500,Dock 2,Forklift near-miss,0.70,False alarm,2026-12-10 05:55:41
+EVT-90501,Dock 1,Person in vehicle lane,0.41,False alarm,2026-12-06 02:07:07
+EVT-90502,Yard gate,Forklift near-miss,0.92,Confirmed,2026-12-06 03:21:42
+EVT-90503,Yard gate,No hard hat or vest,0.64,,2026-12-10 23:55:38
+EVT-90504,Yard gate,Floor spill,0.99,Confirmed,2026-12-08 16:57:49
+EVT-90505,Aisle 4,Forklift near-miss,0.66,False alarm,2026-12-10 04:40:21
+EVT-90506,Loading bay,Forklift near-miss,0.59,False alarm,2026-12-05 22:51:20
+EVT-90507,Aisle 4,Person in vehicle lane,0.62,Confirmed,2026-12-09 21:56:50
+EVT-90508,Dock 1,Person in vehicle lane,0.62,False alarm,2026-12-08 18:10:31
+EVT-90509,Aisle 4,Forklift near-miss,0.67,False alarm,2026-12-10 20:33:31
+EVT-90510,Aisle 9,Forklift near-miss,0.50,False alarm,2026-12-06 09:37:16
+EVT-90511,Yard gate,Forklift near-miss,0.57,False alarm,2026-12-04 05:49:10
+EVT-90512,Yard gate,Floor spill,0.93,Confirmed,2026-12-04 13:06:43
+EVT-90513,Aisle 4,No hard hat or vest,0.73,False alarm,2026-12-10 06:28:08
+EVT-90514,Aisle 4,Person in vehicle lane,0.75,,2026-12-05 10:56:32
+EVT-90515,Loading bay,Blocked exit,0.59,Confirmed,2026-12-10 13:12:16
+EVT-90516,Loading bay,Floor spill,0.50,,2026-12-09 21:36:22
+EVT-90517,Yard gate,Blocked exit,0.34,False alarm,2026-12-09 17:57:48
+EVT-90518,Yard gate,Forklift near-miss,0.57,False alarm,2026-12-04 21:28:47
+EVT-90519,Dock 1,No hard hat or vest,0.74,Confirmed,2026-12-07 01:00:04
+EVT-90520,Pack line,Forklift near-miss,0.70,False alarm,2026-12-04 02:58:32
+EVT-90521,Loading bay,Person in vehicle lane,0.62,Confirmed,2026-12-05 19:38:55
+EVT-90522,Dock 1,No hard hat or vest,0.68,False alarm,2026-12-05 17:12:55
+EVT-90523,Aisle 9,Blocked exit,0.32,,2026-12-08 23:55:26
+EVT-90524,Yard gate,Person in vehicle lane,0.46,False alarm,2026-12-10 16:30:48
+EVT-90525,Aisle 9,Forklift near-miss,0.52,False alarm,2026-12-09 17:35:13
+EVT-90526,Dock 2,Forklift near-miss,0.71,,2026-12-07 21:17:03
+EVT-90527,Yard gate,Person in vehicle lane,0.71,Confirmed,2026-12-06 16:48:51
+EVT-90528,Dock 1,Forklift near-miss,0.53,False alarm,2026-12-08 08:16:04
+EVT-90529,Aisle 4,Person in vehicle lane,0.64,Confirmed,2026-12-04 03:51:57
+EVT-90530,Dock 2,Person in vehicle lane,0.32,False alarm,2026-12-09 04:26:33
+EVT-90531,Aisle 9,Person in vehicle lane,0.54,False alarm,2026-12-10 11:26:02
+EVT-90532,Aisle 9,Person in vehicle lane,0.64,False alarm,2026-12-04 10:20:51
+EVT-90533,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-05 10:38:12
+EVT-90534,Aisle 4,Person in vehicle lane,0.42,False alarm,2026-12-04 14:39:35
+EVT-90535,Loading bay,Person in vehicle lane,0.71,Confirmed,2026-12-04 02:12:34
+EVT-90536,Yard gate,Person in vehicle lane,0.79,Confirmed,2026-12-08 09:27:48
+EVT-90537,Dock 1,Person in vehicle lane,0.88,Confirmed,2026-12-07 16:05:38
+EVT-90538,Loading bay,Forklift near-miss,0.80,,2026-12-08 20:11:41
+EVT-90539,Dock 1,Forklift near-miss,0.69,False alarm,2026-12-05 08:10:13
+EVT-90540,Yard gate,Person in vehicle lane,0.71,Confirmed,2026-12-07 21:17:57
+EVT-90541,Aisle 9,Forklift near-miss,0.42,False alarm,2026-12-05 19:44:17
+EVT-90542,Dock 1,Floor spill,0.91,,2026-12-09 10:08:55
+EVT-90543,Yard gate,Forklift near-miss,0.46,,2026-12-10 09:49:28
+EVT-90544,Yard gate,No hard hat or vest,0.50,False alarm,2026-12-05 12:21:54
+EVT-90545,Aisle 4,Forklift near-miss,0.47,False alarm,2026-12-10 06:00:35
+EVT-90546,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-09 14:39:17
+EVT-90547,Aisle 4,Forklift near-miss,0.49,False alarm,2026-12-04 23:36:40
+EVT-90548,Aisle 9,Floor spill,0.73,,2026-12-05 17:42:59
+EVT-90549,Dock 1,No hard hat or vest,0.50,False alarm,2026-12-08 09:36:05
+EVT-90550,Dock 2,Person in vehicle lane,0.46,False alarm,2026-12-07 17:36:51
+EVT-90551,Pack line,Person in vehicle lane,0.73,Confirmed,2026-12-10 12:09:37
+EVT-90552,Aisle 9,Floor spill,0.99,Confirmed,2026-12-05 03:48:05
+EVT-90553,Loading bay,Floor spill,0.99,Confirmed,2026-12-10 11:51:40
+EVT-90554,Aisle 9,No hard hat or vest,0.56,False alarm,2026-12-07 07:10:52
+EVT-90555,Yard gate,Person in vehicle lane,0.32,False alarm,2026-12-08 08:13:29
+EVT-90556,Dock 1,Blocked exit,0.37,False alarm,2026-12-08 23:11:22
+EVT-90557,Loading bay,Person in vehicle lane,0.32,False alarm,2026-12-10 23:10:21
+EVT-90558,Aisle 4,Person in vehicle lane,0.49,False alarm,2026-12-10 00:23:50
+EVT-90559,Dock 1,Forklift near-miss,0.66,,2026-12-06 14:58:41
+EVT-90560,Yard gate,Forklift near-miss,0.55,Confirmed,2026-12-04 22:06:33
+EVT-90561,Dock 2,Forklift near-miss,0.70,False alarm,2026-12-05 19:23:38
+EVT-90562,Pack line,Person in vehicle lane,0.41,,2026-12-08 12:47:35
+EVT-90563,Pack line,Forklift near-miss,0.54,False alarm,2026-12-09 16:26:17
+EVT-90564,Loading bay,Person in vehicle lane,0.80,Confirmed,2026-12-06 16:17:33
+EVT-90565,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-07 19:04:44
+EVT-90566,Dock 1,No hard hat or vest,0.99,Confirmed,2026-12-06 17:51:00
+EVT-90567,Dock 2,Person in vehicle lane,0.71,Confirmed,2026-12-08 16:23:57
+EVT-90568,Yard gate,Floor spill,0.74,False alarm,2026-12-05 09:19:05
+EVT-90569,Aisle 9,Blocked exit,0.30,False alarm,2026-12-04 12:06:20
+EVT-90570,Yard gate,Person in vehicle lane,0.30,False alarm,2026-12-09 23:17:31
+EVT-90571,Loading bay,Forklift near-miss,0.69,False alarm,2026-12-09 18:23:59
+EVT-90572,Aisle 9,Person in vehicle lane,0.58,False alarm,2026-12-08 23:39:53
+EVT-90573,Yard gate,No hard hat or vest,0.72,False alarm,2026-12-09 19:58:12
+EVT-90574,Dock 1,Person in vehicle lane,0.59,False alarm,2026-12-04 01:40:24
+EVT-90575,Pack line,Forklift near-miss,0.69,False alarm,2026-12-08 03:56:51
+EVT-90576,Yard gate,Person in vehicle lane,0.64,Confirmed,2026-12-10 14:40:35
+EVT-90577,Dock 2,Blocked exit,0.30,False alarm,2026-12-07 02:40:15
+EVT-90578,Aisle 9,Person in vehicle lane,0.55,Confirmed,2026-12-06 18:55:37
+EVT-90579,Yard gate,Person in vehicle lane,0.30,False alarm,2026-12-04 22:42:14
+EVT-90580,Aisle 4,Forklift near-miss,0.48,,2026-12-06 07:33:48
+EVT-90581,Loading bay,Floor spill,0.85,Confirmed,2026-12-06 07:05:15
+EVT-90582,Yard gate,Forklift near-miss,0.38,False alarm,2026-12-09 09:19:18
+EVT-90583,Loading bay,Person in vehicle lane,0.41,False alarm,2026-12-06 22:02:18
+EVT-90584,Pack line,Blocked exit,0.40,False alarm,2026-12-09 19:36:29
+EVT-90585,Loading bay,Forklift near-miss,0.54,False alarm,2026-12-10 20:40:05
+EVT-90586,Dock 2,Person in vehicle lane,0.49,False alarm,2026-12-10 09:44:58
+EVT-90587,Aisle 9,Person in vehicle lane,0.35,False alarm,2026-12-08 07:30:30
+EVT-90588,Aisle 4,Forklift near-miss,0.74,,2026-12-04 03:24:33
+EVT-90589,Aisle 4,Forklift near-miss,0.57,False alarm,2026-12-05 11:52:37
+EVT-90590,Yard gate,No hard hat or vest,0.71,False alarm,2026-12-09 20:01:59
+EVT-90591,Yard gate,Person in vehicle lane,0.53,False alarm,2026-12-10 08:56:50
+EVT-90592,Loading bay,Person in vehicle lane,0.30,,2026-12-09 07:26:35
+EVT-90593,Pack line,Person in vehicle lane,0.77,Confirmed,2026-12-09 02:00:50
+EVT-90594,Dock 1,Forklift near-miss,0.58,Confirmed,2026-12-05 04:51:01
+EVT-90595,Dock 1,Blocked exit,0.38,False alarm,2026-12-09 19:59:30
+EVT-90596,Aisle 4,Forklift near-miss,0.42,False alarm,2026-12-06 01:56:40
+EVT-90597,Loading bay,Floor spill,0.86,Confirmed,2026-12-07 17:07:17
+EVT-90598,Loading bay,Blocked exit,0.58,False alarm,2026-12-08 10:55:25
+EVT-90599,Pack line,Blocked exit,0.54,False alarm,2026-12-07 16:20:56
+EVT-90600,Pack line,Person in vehicle lane,0.59,False alarm,2026-12-09 23:08:15
+EVT-90601,Dock 2,Floor spill,0.81,Confirmed,2026-12-10 18:10:08
+EVT-90602,Yard gate,Blocked exit,0.48,,2026-12-04 15:44:43
+EVT-90603,Loading bay,Person in vehicle lane,0.36,False alarm,2026-12-08 00:46:21
+EVT-90604,Loading bay,Blocked exit,0.30,False alarm,2026-12-06 06:15:24
+EVT-90605,Aisle 9,No hard hat or vest,0.61,,2026-12-05 21:06:31
+EVT-90606,Yard gate,Blocked exit,0.60,False alarm,2026-12-10 07:57:20
+EVT-90607,Aisle 4,No hard hat or vest,0.62,False alarm,2026-12-04 22:41:53
+EVT-90608,Aisle 9,No hard hat or vest,0.69,False alarm,2026-12-09 17:37:36
+EVT-90609,Yard gate,Person in vehicle lane,0.63,,2026-12-10 23:58:51
+EVT-90610,Loading bay,Forklift near-miss,0.82,Confirmed,2026-12-10 15:28:19
+EVT-90611,Aisle 4,Person in vehicle lane,0.55,False alarm,2026-12-08 14:21:56
+EVT-90612,Dock 2,Floor spill,0.82,,2026-12-08 07:28:43
+EVT-90613,Dock 2,Person in vehicle lane,0.50,,2026-12-10 13:01:01
+EVT-90614,Dock 2,No hard hat or vest,0.60,False alarm,2026-12-07 12:34:11
+EVT-90615,Aisle 4,No hard hat or vest,0.63,False alarm,2026-12-04 22:11:12
+EVT-90616,Loading bay,Blocked exit,0.30,False alarm,2026-12-09 09:22:09
+EVT-90617,Loading bay,Forklift near-miss,0.39,False alarm,2026-12-05 00:36:37
+EVT-90618,Dock 1,Forklift near-miss,0.50,False alarm,2026-12-06 08:52:51
+EVT-90619,Pack line,No hard hat or vest,0.96,Confirmed,2026-12-09 22:48:47
+EVT-90620,Aisle 9,Person in vehicle lane,0.46,False alarm,2026-12-10 15:43:44
+EVT-90621,Aisle 9,Floor spill,0.99,Confirmed,2026-12-08 23:53:14
+EVT-90622,Dock 1,Person in vehicle lane,0.46,False alarm,2026-12-06 23:51:38
+EVT-90623,Loading bay,No hard hat or vest,0.90,,2026-12-10 00:03:14
+EVT-90624,Aisle 4,Forklift near-miss,0.40,False alarm,2026-12-05 10:40:04
+EVT-90625,Dock 2,Blocked exit,0.34,False alarm,2026-12-08 00:52:35
+EVT-90626,Aisle 9,No hard hat or vest,0.73,Confirmed,2026-12-05 23:03:32
+EVT-90627,Loading bay,Person in vehicle lane,0.54,Confirmed,2026-12-06 20:54:36
+EVT-90628,Dock 1,Blocked exit,0.34,,2026-12-08 06:04:43
+EVT-90629,Loading bay,Floor spill,0.83,Confirmed,2026-12-08 07:18:18
+EVT-90630,Aisle 9,Person in vehicle lane,0.61,Confirmed,2026-12-10 10:33:35
+EVT-90631,Aisle 4,Forklift near-miss,0.36,False alarm,2026-12-04 06:43:47
+EVT-90632,Dock 1,Floor spill,0.82,Confirmed,2026-12-05 21:16:42
+EVT-90633,Dock 2,Forklift near-miss,0.61,False alarm,2026-12-10 08:15:34
+EVT-90634,Yard gate,No hard hat or vest,0.74,Confirmed,2026-12-04 13:52:47
+EVT-90635,Aisle 9,Floor spill,0.89,,2026-12-05 15:22:13
+EVT-90636,Yard gate,Forklift near-miss,0.45,False alarm,2026-12-06 06:28:42
+EVT-90637,Aisle 9,Forklift near-miss,0.49,False alarm,2026-12-04 02:30:43
+EVT-90638,Pack line,No hard hat or vest,0.74,Confirmed,2026-12-05 00:23:07
+EVT-90639,Aisle 9,Forklift near-miss,0.85,Confirmed,2026-12-05 04:35:09
+EVT-90640,Aisle 4,No hard hat or vest,0.64,,2026-12-09 15:16:14
+EVT-90641,Aisle 9,Person in vehicle lane,0.49,False alarm,2026-12-07 09:41:41
+EVT-90642,Pack line,No hard hat or vest,0.60,False alarm,2026-12-04 18:43:58
+EVT-90643,Pack line,Forklift near-miss,0.53,False alarm,2026-12-06 23:51:35
+EVT-90644,Pack line,Blocked exit,0.49,False alarm,2026-12-07 00:09:24
+EVT-90645,Aisle 4,Blocked exit,0.80,Confirmed,2026-12-04 16:43:54
+EVT-90646,Aisle 9,Floor spill,0.69,,2026-12-07 03:10:22
+EVT-90647,Dock 1,Person in vehicle lane,0.38,False alarm,2026-12-07 06:50:54
+EVT-90648,Aisle 9,No hard hat or vest,0.70,False alarm,2026-12-08 19:21:58
+EVT-90649,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-07 15:44:10
+EVT-90650,Yard gate,Blocked exit,0.34,False alarm,2026-12-05 22:29:20
+EVT-90651,Yard gate,Blocked exit,0.55,,2026-12-07 18:48:35
+EVT-90652,Aisle 4,Forklift near-miss,0.42,False alarm,2026-12-07 08:47:26
+EVT-90653,Dock 2,Person in vehicle lane,0.58,False alarm,2026-12-06 05:52:58
+EVT-90654,Aisle 9,Person in vehicle lane,0.44,,2026-12-09 00:32:13
+EVT-90655,Aisle 4,Forklift near-miss,0.90,Confirmed,2026-12-04 02:11:29
+EVT-90656,Pack line,Person in vehicle lane,0.36,False alarm,2026-12-08 01:06:31
+EVT-90657,Aisle 9,Person in vehicle lane,0.61,False alarm,2026-12-08 07:09:38
+EVT-90658,Loading bay,No hard hat or vest,0.61,False alarm,2026-12-04 03:46:53
+EVT-90659,Yard gate,Person in vehicle lane,0.42,,2026-12-06 21:21:12
+EVT-90660,Aisle 9,Blocked exit,0.59,False alarm,2026-12-07 18:26:29
+EVT-90661,Dock 2,Forklift near-miss,0.68,False alarm,2026-12-09 00:46:20
+EVT-90662,Pack line,Person in vehicle lane,0.61,False alarm,2026-12-07 17:41:48
+EVT-90663,Dock 1,Floor spill,0.99,Confirmed,2026-12-06 10:30:08
+EVT-90664,Dock 2,Forklift near-miss,0.83,False alarm,2026-12-04 14:20:04
+EVT-90665,Dock 1,Person in vehicle lane,0.60,Confirmed,2026-12-04 18:47:14
+EVT-90666,Yard gate,Person in vehicle lane,0.47,False alarm,2026-12-04 08:04:07
+EVT-90667,Aisle 9,Person in vehicle lane,0.31,False alarm,2026-12-06 01:22:47
+EVT-90668,Dock 2,No hard hat or vest,0.72,False alarm,2026-12-04 14:26:41
+EVT-90669,Pack line,Floor spill,0.91,Confirmed,2026-12-05 06:41:59
+EVT-90670,Pack line,No hard hat or vest,0.80,False alarm,2026-12-09 14:37:23
+EVT-90671,Yard gate,Forklift near-miss,0.60,False alarm,2026-12-07 10:21:07
+EVT-90672,Loading bay,Person in vehicle lane,0.58,False alarm,2026-12-04 04:05:27
+EVT-90673,Loading bay,Person in vehicle lane,0.33,False alarm,2026-12-10 02:40:17
+EVT-90674,Dock 2,Person in vehicle lane,0.32,False alarm,2026-12-08 05:30:45
+EVT-90675,Aisle 9,Forklift near-miss,0.56,False alarm,2026-12-08 21:52:03
+EVT-90676,Aisle 4,No hard hat or vest,0.53,False alarm,2026-12-07 15:55:13
+EVT-90677,Dock 1,Person in vehicle lane,0.62,False alarm,2026-12-08 17:58:20
+EVT-90678,Aisle 4,Forklift near-miss,0.60,,2026-12-04 22:23:52
+EVT-90679,Dock 2,No hard hat or vest,0.84,False alarm,2026-12-06 23:07:05
+EVT-90680,Yard gate,Person in vehicle lane,0.57,False alarm,2026-12-04 22:45:16
+EVT-90681,Yard gate,Floor spill,0.99,Confirmed,2026-12-10 12:04:20
+EVT-90682,Aisle 9,Forklift near-miss,0.91,,2026-12-05 13:11:57
+EVT-90683,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-07 17:16:45
+EVT-90684,Dock 1,Blocked exit,0.68,Confirmed,2026-12-07 03:31:07
+EVT-90685,Dock 1,Floor spill,0.73,False alarm,2026-12-08 16:43:46
+EVT-90686,Dock 2,Forklift near-miss,0.83,False alarm,2026-12-10 12:23:28
+EVT-90687,Loading bay,No hard hat or vest,0.98,,2026-12-07 23:17:52
+EVT-90688,Loading bay,Blocked exit,0.30,,2026-12-05 05:39:26
+EVT-90689,Dock 1,Forklift near-miss,0.67,False alarm,2026-12-10 01:17:45
+EVT-90690,Pack line,Blocked exit,0.51,False alarm,2026-12-04 09:51:01
+EVT-90691,Dock 2,Forklift near-miss,0.67,,2026-12-10 19:15:51
+EVT-90692,Dock 1,Forklift near-miss,0.67,False alarm,2026-12-09 22:21:33
+EVT-90693,Pack line,Blocked exit,0.30,False alarm,2026-12-07 03:42:23
+EVT-90694,Aisle 4,Forklift near-miss,0.72,Confirmed,2026-12-06 16:57:10
+EVT-90695,Loading bay,Person in vehicle lane,0.84,Confirmed,2026-12-07 23:18:37
+EVT-90696,Loading bay,No hard hat or vest,0.55,False alarm,2026-12-10 15:53:30
+EVT-90697,Dock 2,Person in vehicle lane,0.32,False alarm,2026-12-04 08:33:02
+EVT-90698,Loading bay,Forklift near-miss,0.61,,2026-12-04 23:09:51
+EVT-90699,Loading bay,Blocked exit,0.58,False alarm,2026-12-09 15:31:10
+EVT-90700,Dock 2,Person in vehicle lane,0.31,False alarm,2026-12-06 18:43:02
+EVT-90701,Dock 2,No hard hat or vest,0.99,Confirmed,2026-12-04 13:21:43
+EVT-90702,Yard gate,Blocked exit,0.41,False alarm,2026-12-10 04:00:28
+EVT-90703,Aisle 9,Forklift near-miss,0.55,False alarm,2026-12-05 06:08:39
+EVT-90704,Dock 2,Blocked exit,0.30,False alarm,2026-12-04 11:49:19
+EVT-90705,Dock 1,Person in vehicle lane,0.80,Confirmed,2026-12-06 21:01:08
+EVT-90706,Yard gate,Floor spill,0.65,False alarm,2026-12-10 01:37:28
+EVT-90707,Dock 2,No hard hat or vest,0.74,False alarm,2026-12-09 08:01:56
+EVT-90708,Dock 1,Person in vehicle lane,0.73,Confirmed,2026-12-09 11:10:54
+EVT-90709,Dock 1,Person in vehicle lane,0.37,False alarm,2026-12-04 01:22:13
+EVT-90710,Loading bay,Blocked exit,0.50,Confirmed,2026-12-08 09:31:57
+EVT-90711,Dock 1,Person in vehicle lane,0.67,Confirmed,2026-12-04 19:41:32
+EVT-90712,Dock 2,No hard hat or vest,0.99,Confirmed,2026-12-09 07:58:25
+EVT-90713,Pack line,Person in vehicle lane,0.36,,2026-12-04 10:06:22
+EVT-90714,Loading bay,Person in vehicle lane,0.53,Confirmed,2026-12-07 16:06:06
+EVT-90715,Dock 2,Person in vehicle lane,0.57,False alarm,2026-12-05 03:23:15
+EVT-90716,Loading bay,Forklift near-miss,0.57,False alarm,2026-12-08 22:29:06
+EVT-90717,Yard gate,Forklift near-miss,0.46,False alarm,2026-12-07 08:19:58
+EVT-90718,Pack line,Person in vehicle lane,0.52,,2026-12-05 23:23:18
+EVT-90719,Yard gate,Forklift near-miss,0.48,,2026-12-09 10:50:22
+EVT-90720,Dock 1,Forklift near-miss,0.42,False alarm,2026-12-05 04:12:59
+EVT-90721,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-04 03:42:19
+EVT-90722,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-08 21:09:48
+EVT-90723,Aisle 4,Forklift near-miss,0.55,False alarm,2026-12-09 22:06:19
+EVT-90724,Pack line,Person in vehicle lane,0.57,False alarm,2026-12-06 13:33:56
+EVT-90725,Aisle 4,Person in vehicle lane,0.49,,2026-12-04 12:30:24
+EVT-90726,Aisle 9,Person in vehicle lane,0.64,,2026-12-07 10:44:36
+EVT-90727,Dock 1,Floor spill,0.97,,2026-12-08 21:14:26
+EVT-90728,Loading bay,Blocked exit,0.32,False alarm,2026-12-09 06:55:00
+EVT-90729,Yard gate,Person in vehicle lane,0.52,,2026-12-09 22:42:58
+EVT-90730,Dock 1,Person in vehicle lane,0.63,False alarm,2026-12-04 18:49:51
+EVT-90731,Dock 2,Forklift near-miss,0.69,False alarm,2026-12-08 00:29:46
+EVT-90732,Dock 2,Blocked exit,0.51,False alarm,2026-12-10 11:59:18
+EVT-90733,Yard gate,Floor spill,0.99,,2026-12-05 15:54:25
+EVT-90734,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 02:46:38
+EVT-90735,Dock 2,No hard hat or vest,0.73,Confirmed,2026-12-10 16:03:09
+EVT-90736,Pack line,Blocked exit,0.53,False alarm,2026-12-09 02:39:20
+EVT-90737,Dock 1,Floor spill,0.98,Confirmed,2026-12-09 01:15:33
+EVT-90738,Aisle 9,Forklift near-miss,0.41,False alarm,2026-12-09 06:41:15
+EVT-90739,Loading bay,Person in vehicle lane,0.56,False alarm,2026-12-05 21:52:59
+EVT-90740,Aisle 9,Forklift near-miss,0.44,False alarm,2026-12-06 10:37:55
+EVT-90741,Dock 2,Person in vehicle lane,0.43,False alarm,2026-12-08 09:32:26
+EVT-90742,Yard gate,Person in vehicle lane,0.42,,2026-12-09 15:58:21
+EVT-90743,Loading bay,No hard hat or vest,0.87,,2026-12-07 05:54:18
+EVT-90744,Loading bay,Person in vehicle lane,0.87,Confirmed,2026-12-09 23:19:39
+EVT-90745,Dock 2,Floor spill,0.52,False alarm,2026-12-04 23:35:18
+EVT-90746,Yard gate,Forklift near-miss,0.42,False alarm,2026-12-06 08:48:20
+EVT-90747,Aisle 4,Forklift near-miss,0.93,Confirmed,2026-12-04 17:19:01
+EVT-90748,Aisle 9,Blocked exit,0.30,False alarm,2026-12-10 21:47:28
+EVT-90749,Loading bay,Forklift near-miss,0.68,,2026-12-06 08:17:35
+EVT-90750,Aisle 9,Person in vehicle lane,0.48,False alarm,2026-12-06 14:53:24
+EVT-90751,Yard gate,Floor spill,0.90,Confirmed,2026-12-09 11:18:44
+EVT-90752,Aisle 9,Person in vehicle lane,0.36,False alarm,2026-12-06 02:36:37
+EVT-90753,Aisle 4,Person in vehicle lane,0.69,Confirmed,2026-12-09 18:42:42
+EVT-90754,Yard gate,Person in vehicle lane,0.75,Confirmed,2026-12-04 21:30:36
+EVT-90755,Dock 2,No hard hat or vest,0.68,False alarm,2026-12-05 04:42:34
+EVT-90756,Pack line,Person in vehicle lane,0.48,False alarm,2026-12-08 06:20:32
+EVT-90757,Yard gate,Blocked exit,0.50,False alarm,2026-12-08 05:58:05
+EVT-90758,Dock 1,Forklift near-miss,0.54,False alarm,2026-12-06 22:31:12
+EVT-90759,Dock 2,Person in vehicle lane,0.54,False alarm,2026-12-04 14:50:12
+EVT-90760,Dock 1,Forklift near-miss,0.31,False alarm,2026-12-10 18:00:08
+EVT-90761,Pack line,Blocked exit,0.62,Confirmed,2026-12-07 06:36:58
+EVT-90762,Loading bay,Person in vehicle lane,0.79,Confirmed,2026-12-10 04:15:12
+EVT-90763,Aisle 9,Forklift near-miss,0.61,False alarm,2026-12-06 19:34:32
+EVT-90764,Aisle 4,Person in vehicle lane,0.64,False alarm,2026-12-06 23:04:52
+EVT-90765,Dock 1,Forklift near-miss,0.34,False alarm,2026-12-05 16:30:54
+EVT-90766,Yard gate,Blocked exit,0.30,False alarm,2026-12-04 11:03:37
+EVT-90767,Aisle 9,Person in vehicle lane,0.33,False alarm,2026-12-09 16:28:31
+EVT-90768,Aisle 4,Forklift near-miss,0.60,Confirmed,2026-12-07 16:14:10
+EVT-90769,Aisle 9,No hard hat or vest,0.99,Confirmed,2026-12-06 07:38:09
+EVT-90770,Pack line,Person in vehicle lane,0.39,False alarm,2026-12-09 02:15:40
+EVT-90771,Yard gate,Person in vehicle lane,0.69,Confirmed,2026-12-08 23:16:23
+EVT-90772,Aisle 4,No hard hat or vest,0.71,False alarm,2026-12-06 23:59:43
+EVT-90773,Aisle 4,Forklift near-miss,0.68,False alarm,2026-12-07 17:45:53
+EVT-90774,Dock 1,Forklift near-miss,0.57,Confirmed,2026-12-08 21:47:32
+EVT-90775,Dock 1,Forklift near-miss,0.43,False alarm,2026-12-10 17:55:33
+EVT-90776,Dock 1,Forklift near-miss,0.75,Confirmed,2026-12-04 15:40:15
+EVT-90777,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-06 09:10:43
+EVT-90778,Pack line,Person in vehicle lane,0.87,Confirmed,2026-12-09 08:50:07
+EVT-90779,Yard gate,No hard hat or vest,0.72,Confirmed,2026-12-09 00:15:41
+EVT-90780,Aisle 4,Forklift near-miss,0.67,Confirmed,2026-12-10 18:24:56
+EVT-90781,Aisle 4,Blocked exit,0.46,False alarm,2026-12-04 04:03:28
+EVT-90782,Dock 2,Person in vehicle lane,0.44,False alarm,2026-12-10 13:40:41
+EVT-90783,Dock 1,Forklift near-miss,0.52,False alarm,2026-12-08 12:49:19
+EVT-90784,Dock 1,No hard hat or vest,0.90,Confirmed,2026-12-10 14:11:38
+EVT-90785,Pack line,Person in vehicle lane,0.51,False alarm,2026-12-10 12:16:08
+EVT-90786,Dock 1,Person in vehicle lane,0.60,False alarm,2026-12-06 01:29:01
+EVT-90787,Aisle 9,Forklift near-miss,0.37,False alarm,2026-12-09 19:06:26
+EVT-90788,Loading bay,Blocked exit,0.49,False alarm,2026-12-05 15:32:19
+EVT-90789,Dock 1,Floor spill,0.92,Confirmed,2026-12-04 14:59:09
+EVT-90790,Loading bay,Blocked exit,0.56,False alarm,2026-12-08 18:13:49
+EVT-90791,Loading bay,Person in vehicle lane,0.44,False alarm,2026-12-05 07:54:57
+EVT-90792,Dock 1,Floor spill,0.99,Confirmed,2026-12-06 01:28:00
+EVT-90793,Pack line,Forklift near-miss,0.73,Confirmed,2026-12-06 08:46:32
+EVT-90794,Dock 1,Blocked exit,0.58,False alarm,2026-12-04 03:43:53
+EVT-90795,Dock 1,Person in vehicle lane,0.62,Confirmed,2026-12-06 15:36:16
+EVT-90796,Pack line,Forklift near-miss,0.62,,2026-12-04 20:05:47
+EVT-90797,Pack line,Person in vehicle lane,0.32,False alarm,2026-12-10 07:16:39
+EVT-90798,Pack line,Forklift near-miss,0.74,,2026-12-05 15:53:39
+EVT-90799,Dock 1,Person in vehicle lane,0.45,False alarm,2026-12-10 04:17:15
+EVT-90800,Aisle 9,Blocked exit,0.47,False alarm,2026-12-04 07:18:30
+EVT-90801,Yard gate,Person in vehicle lane,0.63,Confirmed,2026-12-06 19:51:07
+EVT-90802,Yard gate,Person in vehicle lane,0.61,Confirmed,2026-12-08 22:38:08
+EVT-90803,Aisle 9,Blocked exit,0.30,False alarm,2026-12-10 14:49:50
+EVT-90804,Dock 2,Forklift near-miss,0.61,,2026-12-09 10:43:11
+EVT-90805,Aisle 4,Person in vehicle lane,0.56,False alarm,2026-12-04 13:12:46
+EVT-90806,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-04 18:49:11
+EVT-90807,Dock 2,No hard hat or vest,0.93,Confirmed,2026-12-07 20:29:33
+EVT-90808,Aisle 4,Blocked exit,0.46,False alarm,2026-12-10 18:41:32
+EVT-90809,Dock 2,Person in vehicle lane,0.65,,2026-12-09 13:41:37
+EVT-90810,Pack line,Forklift near-miss,0.68,Confirmed,2026-12-08 17:10:11
+EVT-90811,Aisle 4,Forklift near-miss,0.54,False alarm,2026-12-04 06:33:27
+EVT-90812,Dock 2,No hard hat or vest,0.78,False alarm,2026-12-08 05:45:02
+EVT-90813,Dock 1,Forklift near-miss,0.77,Confirmed,2026-12-08 04:58:27
+EVT-90814,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-10 04:54:42
+EVT-90815,Yard gate,Person in vehicle lane,0.30,False alarm,2026-12-09 00:06:12
+EVT-90816,Pack line,No hard hat or vest,0.81,Confirmed,2026-12-06 03:12:38
+EVT-90817,Yard gate,No hard hat or vest,0.61,False alarm,2026-12-09 11:27:08
+EVT-90818,Aisle 4,Forklift near-miss,0.35,False alarm,2026-12-07 15:52:41
+EVT-90819,Pack line,Person in vehicle lane,0.55,Confirmed,2026-12-06 17:04:34
+EVT-90820,Dock 2,Forklift near-miss,0.85,False alarm,2026-12-09 17:44:37
+EVT-90821,Aisle 4,Floor spill,0.81,Confirmed,2026-12-08 03:56:37
+EVT-90822,Pack line,Blocked exit,0.51,False alarm,2026-12-05 15:12:29
+EVT-90823,Pack line,Forklift near-miss,0.42,False alarm,2026-12-09 15:17:34
+EVT-90824,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-10 16:38:07
+EVT-90825,Pack line,Person in vehicle lane,0.70,Confirmed,2026-12-08 20:58:02
+EVT-90826,Yard gate,No hard hat or vest,0.62,False alarm,2026-12-06 02:49:35
+EVT-90827,Aisle 4,Forklift near-miss,0.53,False alarm,2026-12-05 09:04:23
+EVT-90828,Aisle 9,Forklift near-miss,0.77,Confirmed,2026-12-06 02:36:40
+EVT-90829,Dock 1,Person in vehicle lane,0.64,False alarm,2026-12-04 20:19:14
+EVT-90830,Aisle 9,Person in vehicle lane,0.71,Confirmed,2026-12-07 13:29:57
+EVT-90831,Yard gate,Person in vehicle lane,0.86,Confirmed,2026-12-04 20:53:41
+EVT-90832,Loading bay,Forklift near-miss,0.35,False alarm,2026-12-08 10:03:11
+EVT-90833,Aisle 9,Person in vehicle lane,0.88,Confirmed,2026-12-04 18:48:45
+EVT-90834,Yard gate,Person in vehicle lane,0.52,False alarm,2026-12-08 13:07:05
+EVT-90835,Aisle 4,No hard hat or vest,0.79,Confirmed,2026-12-07 17:37:29
+EVT-90836,Dock 1,Floor spill,0.67,False alarm,2026-12-10 13:15:20
+EVT-90837,Aisle 9,Forklift near-miss,0.63,Confirmed,2026-12-06 17:55:02
+EVT-90838,Aisle 4,Person in vehicle lane,0.86,Confirmed,2026-12-04 14:57:17
+EVT-90839,Aisle 9,Floor spill,0.99,Confirmed,2026-12-04 23:24:12
+EVT-90840,Loading bay,Person in vehicle lane,0.45,False alarm,2026-12-10 12:51:55
+EVT-90841,Yard gate,Person in vehicle lane,0.72,Confirmed,2026-12-07 13:27:22
+EVT-90842,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-05 18:38:23
+EVT-90843,Aisle 9,Forklift near-miss,0.57,False alarm,2026-12-04 07:06:55
+EVT-90844,Dock 1,Floor spill,0.81,Confirmed,2026-12-07 04:31:14
+EVT-90845,Loading bay,No hard hat or vest,0.46,False alarm,2026-12-04 12:48:53
+EVT-90846,Loading bay,Blocked exit,0.31,,2026-12-10 04:11:47
+EVT-90847,Aisle 4,Person in vehicle lane,0.46,,2026-12-05 19:02:57
+EVT-90848,Dock 2,Person in vehicle lane,0.89,,2026-12-07 06:35:39
+EVT-90849,Yard gate,Person in vehicle lane,0.62,Confirmed,2026-12-05 17:12:27
+EVT-90850,Yard gate,Person in vehicle lane,0.59,False alarm,2026-12-09 10:35:05
+EVT-90851,Dock 1,Blocked exit,0.51,False alarm,2026-12-07 03:56:45
+EVT-90852,Loading bay,Person in vehicle lane,0.54,Confirmed,2026-12-09 14:36:05
+EVT-90853,Aisle 9,Blocked exit,0.62,,2026-12-10 01:05:47
+EVT-90854,Aisle 9,No hard hat or vest,0.79,False alarm,2026-12-05 01:31:56
+EVT-90855,Dock 2,Blocked exit,0.32,False alarm,2026-12-07 10:38:02
+EVT-90856,Aisle 9,No hard hat or vest,0.66,False alarm,2026-12-09 16:22:04
+EVT-90857,Dock 2,Floor spill,0.63,False alarm,2026-12-10 18:14:51
+EVT-90858,Dock 1,Forklift near-miss,0.59,Confirmed,2026-12-07 00:16:29
+EVT-90859,Aisle 4,Floor spill,0.67,False alarm,2026-12-08 19:41:38
+EVT-90860,Loading bay,Floor spill,0.87,Confirmed,2026-12-05 11:27:57
+EVT-90861,Aisle 4,Forklift near-miss,0.94,Confirmed,2026-12-09 09:58:11
+EVT-90862,Pack line,Person in vehicle lane,0.76,Confirmed,2026-12-10 15:15:59
+EVT-90863,Dock 2,Floor spill,0.99,Confirmed,2026-12-05 01:11:48
+EVT-90864,Pack line,Blocked exit,0.30,False alarm,2026-12-07 19:01:26
+EVT-90865,Dock 2,Person in vehicle lane,0.48,False alarm,2026-12-09 13:31:01
+EVT-90866,Dock 1,Forklift near-miss,0.57,Confirmed,2026-12-08 07:15:33
+EVT-90867,Pack line,Person in vehicle lane,0.39,False alarm,2026-12-06 01:14:25
+EVT-90868,Pack line,Person in vehicle lane,0.50,Confirmed,2026-12-07 23:53:03
+EVT-90869,Loading bay,Floor spill,0.95,,2026-12-09 07:58:10
+EVT-90870,Aisle 4,Person in vehicle lane,0.33,False alarm,2026-12-07 05:09:22
+EVT-90871,Aisle 4,Blocked exit,0.37,False alarm,2026-12-07 22:38:52
+EVT-90872,Aisle 4,Forklift near-miss,0.85,Confirmed,2026-12-10 04:56:51
+EVT-90873,Yard gate,Blocked exit,0.44,False alarm,2026-12-08 00:00:01
+EVT-90874,Aisle 9,Floor spill,0.58,False alarm,2026-12-07 10:22:50
+EVT-90875,Yard gate,No hard hat or vest,0.57,False alarm,2026-12-09 17:02:11
+EVT-90876,Loading bay,Floor spill,0.89,False alarm,2026-12-09 16:43:07
+EVT-90877,Yard gate,Forklift near-miss,0.91,Confirmed,2026-12-07 13:40:39
+EVT-90878,Dock 2,Person in vehicle lane,0.33,False alarm,2026-12-06 01:59:13
+EVT-90879,Dock 2,Blocked exit,0.53,False alarm,2026-12-04 19:05:52
+EVT-90880,Yard gate,Person in vehicle lane,0.67,,2026-12-08 19:46:59
+EVT-90881,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-06 08:43:50
+EVT-90882,Pack line,Person in vehicle lane,0.42,False alarm,2026-12-04 15:45:48
+EVT-90883,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-05 07:21:02
+EVT-90884,Dock 2,Forklift near-miss,0.79,False alarm,2026-12-07 04:46:33
+EVT-90885,Yard gate,Blocked exit,0.75,Confirmed,2026-12-04 13:33:28
+EVT-90886,Yard gate,Person in vehicle lane,0.59,Confirmed,2026-12-07 15:30:30
+EVT-90887,Yard gate,Forklift near-miss,0.44,False alarm,2026-12-04 18:56:13
+EVT-90888,Pack line,Person in vehicle lane,0.56,False alarm,2026-12-08 04:49:05
+EVT-90889,Aisle 4,Forklift near-miss,0.79,Confirmed,2026-12-10 02:53:26
+EVT-90890,Aisle 4,Forklift near-miss,0.53,False alarm,2026-12-06 02:25:38
+EVT-90891,Pack line,Person in vehicle lane,0.62,False alarm,2026-12-08 11:26:06
+EVT-90892,Pack line,Forklift near-miss,0.56,False alarm,2026-12-07 04:53:44
+EVT-90893,Dock 2,Blocked exit,0.50,False alarm,2026-12-09 17:42:46
+EVT-90894,Aisle 9,Forklift near-miss,0.88,Confirmed,2026-12-07 12:50:02
+EVT-90895,Aisle 9,No hard hat or vest,0.99,Confirmed,2026-12-06 05:08:33
+EVT-90896,Yard gate,Blocked exit,0.46,False alarm,2026-12-07 09:24:42
+EVT-90897,Pack line,Person in vehicle lane,0.50,Confirmed,2026-12-04 06:52:16
+EVT-90898,Dock 2,Person in vehicle lane,0.39,False alarm,2026-12-08 11:14:20
+EVT-90899,Aisle 9,Person in vehicle lane,0.55,,2026-12-05 00:02:23
+EVT-90900,Aisle 9,Person in vehicle lane,0.64,False alarm,2026-12-06 08:17:23
+EVT-90901,Aisle 9,Person in vehicle lane,0.63,Confirmed,2026-12-06 19:18:28
+EVT-90902,Yard gate,Forklift near-miss,0.58,,2026-12-08 01:22:07
+EVT-90903,Aisle 4,Forklift near-miss,0.53,False alarm,2026-12-05 04:28:54
+EVT-90904,Aisle 9,Person in vehicle lane,0.47,False alarm,2026-12-09 16:35:21
+EVT-90905,Loading bay,Forklift near-miss,0.80,Confirmed,2026-12-07 18:46:08
+EVT-90906,Yard gate,Forklift near-miss,0.51,,2026-12-10 02:21:51
+EVT-90907,Yard gate,Person in vehicle lane,0.30,False alarm,2026-12-10 22:46:53
+EVT-90908,Pack line,Blocked exit,0.50,False alarm,2026-12-04 18:25:37
+EVT-90909,Loading bay,No hard hat or vest,0.77,Confirmed,2026-12-09 07:42:56
+EVT-90910,Aisle 9,Person in vehicle lane,0.37,False alarm,2026-12-08 05:22:02
+EVT-90911,Dock 1,Forklift near-miss,0.53,False alarm,2026-12-09 01:37:39
+EVT-90912,Pack line,No hard hat or vest,0.99,,2026-12-09 11:18:52
+EVT-90913,Dock 2,Floor spill,0.99,Confirmed,2026-12-06 18:11:46
+EVT-90914,Pack line,No hard hat or vest,0.88,Confirmed,2026-12-04 05:16:41
+EVT-90915,Pack line,Forklift near-miss,0.41,False alarm,2026-12-08 03:35:03
+EVT-90916,Pack line,Forklift near-miss,0.69,False alarm,2026-12-10 04:13:25
+EVT-90917,Dock 1,Floor spill,0.77,Confirmed,2026-12-04 05:19:03
+EVT-90918,Yard gate,Forklift near-miss,0.52,False alarm,2026-12-05 05:02:33
+EVT-90919,Aisle 4,Forklift near-miss,0.85,Confirmed,2026-12-10 19:22:18
+EVT-90920,Yard gate,Person in vehicle lane,0.45,False alarm,2026-12-09 00:43:48
+EVT-90921,Aisle 4,Person in vehicle lane,0.44,False alarm,2026-12-07 19:47:28
+EVT-90922,Aisle 4,Forklift near-miss,0.68,False alarm,2026-12-09 01:23:19
+EVT-90923,Yard gate,Floor spill,0.93,Confirmed,2026-12-08 18:39:28
+EVT-90924,Pack line,Floor spill,0.57,False alarm,2026-12-05 21:28:33
+EVT-90925,Dock 2,Person in vehicle lane,0.39,False alarm,2026-12-05 17:35:25
+EVT-90926,Yard gate,No hard hat or vest,0.57,False alarm,2026-12-09 19:52:26
+EVT-90927,Yard gate,Person in vehicle lane,0.60,Confirmed,2026-12-10 15:16:23
+EVT-90928,Dock 1,Forklift near-miss,0.49,False alarm,2026-12-04 05:14:44
+EVT-90929,Dock 1,Person in vehicle lane,0.77,Confirmed,2026-12-04 12:16:35
+EVT-90930,Aisle 4,Forklift near-miss,0.64,False alarm,2026-12-08 00:59:16
+EVT-90931,Aisle 4,Person in vehicle lane,0.52,False alarm,2026-12-05 12:08:24
+EVT-90932,Pack line,Blocked exit,0.57,False alarm,2026-12-08 14:10:59
+EVT-90933,Pack line,Forklift near-miss,0.55,False alarm,2026-12-05 19:05:12
+EVT-90934,Dock 1,Blocked exit,0.33,False alarm,2026-12-09 16:29:53
+EVT-90935,Aisle 9,Person in vehicle lane,0.64,False alarm,2026-12-09 04:56:34
+EVT-90936,Dock 1,Floor spill,0.62,False alarm,2026-12-07 17:04:02
+EVT-90937,Yard gate,Blocked exit,0.53,False alarm,2026-12-04 17:17:23
+EVT-90938,Loading bay,Person in vehicle lane,0.57,False alarm,2026-12-07 06:16:27
+EVT-90939,Loading bay,Floor spill,0.99,Confirmed,2026-12-10 02:42:36
+EVT-90940,Aisle 4,Floor spill,0.83,,2026-12-05 04:30:56
+EVT-90941,Loading bay,No hard hat or vest,0.61,False alarm,2026-12-10 16:30:50
+EVT-90942,Aisle 4,Floor spill,0.99,Confirmed,2026-12-04 07:36:55
+EVT-90943,Aisle 9,Forklift near-miss,0.67,False alarm,2026-12-09 02:27:10
+EVT-90944,Dock 2,Floor spill,0.63,False alarm,2026-12-06 05:52:56
+EVT-90945,Dock 2,Forklift near-miss,0.67,,2026-12-09 10:35:30
+EVT-90946,Aisle 4,Floor spill,0.95,Confirmed,2026-12-09 21:45:38
+EVT-90947,Dock 1,Forklift near-miss,0.63,False alarm,2026-12-05 16:09:51
+EVT-90948,Pack line,Forklift near-miss,0.47,False alarm,2026-12-08 16:36:38
+EVT-90949,Aisle 9,Forklift near-miss,0.38,False alarm,2026-12-07 00:32:03
+EVT-90950,Loading bay,Person in vehicle lane,0.61,,2026-12-04 04:21:39
+EVT-90951,Dock 1,Forklift near-miss,0.52,False alarm,2026-12-09 21:04:01
+EVT-90952,Aisle 9,Blocked exit,0.83,Confirmed,2026-12-05 09:33:30
+EVT-90953,Pack line,Forklift near-miss,0.33,False alarm,2026-12-09 09:43:44
+EVT-90954,Dock 2,Person in vehicle lane,0.64,False alarm,2026-12-07 14:54:29
+EVT-90955,Aisle 4,Blocked exit,0.43,,2026-12-10 23:43:00
+EVT-90956,Pack line,Forklift near-miss,0.46,False alarm,2026-12-09 12:18:27
+EVT-90957,Yard gate,Forklift near-miss,0.79,Confirmed,2026-12-08 20:02:19
+EVT-90958,Yard gate,Forklift near-miss,0.66,Confirmed,2026-12-05 10:33:38
+EVT-90959,Loading bay,Forklift near-miss,0.68,False alarm,2026-12-09 17:26:09
+EVT-90960,Dock 2,Person in vehicle lane,0.74,Confirmed,2026-12-09 04:07:23
+EVT-90961,Yard gate,Forklift near-miss,0.53,,2026-12-04 12:43:56
+EVT-90962,Aisle 4,Forklift near-miss,0.60,False alarm,2026-12-10 15:02:32
+EVT-90963,Dock 2,Blocked exit,0.59,False alarm,2026-12-10 17:34:13
+EVT-90964,Aisle 9,Floor spill,0.93,Confirmed,2026-12-06 23:36:23
+EVT-90965,Aisle 9,Person in vehicle lane,0.60,,2026-12-04 02:35:56
+EVT-90966,Dock 1,Floor spill,0.99,Confirmed,2026-12-07 19:34:27
+EVT-90967,Dock 2,Blocked exit,0.45,,2026-12-10 02:50:28
+EVT-90968,Dock 1,Floor spill,0.50,False alarm,2026-12-08 08:40:07
+EVT-90969,Yard gate,Floor spill,0.80,False alarm,2026-12-06 01:33:48
+EVT-90970,Dock 1,Person in vehicle lane,0.54,False alarm,2026-12-05 12:54:56
+EVT-90971,Dock 2,Person in vehicle lane,0.58,False alarm,2026-12-08 02:35:21
+EVT-90972,Aisle 9,Person in vehicle lane,0.57,Confirmed,2026-12-04 23:18:20
+EVT-90973,Aisle 9,Floor spill,0.64,False alarm,2026-12-09 22:42:05
+EVT-90974,Aisle 4,Person in vehicle lane,0.34,False alarm,2026-12-06 12:54:25
+EVT-90975,Aisle 4,Person in vehicle lane,0.55,Confirmed,2026-12-09 15:00:32
+EVT-90976,Aisle 4,No hard hat or vest,0.69,False alarm,2026-12-05 03:04:03
+EVT-90977,Yard gate,Forklift near-miss,0.48,False alarm,2026-12-10 15:46:50
+EVT-90978,Pack line,Forklift near-miss,0.44,False alarm,2026-12-04 09:37:23
+EVT-90979,Yard gate,Person in vehicle lane,0.88,Confirmed,2026-12-05 00:45:17
+EVT-90980,Aisle 9,Forklift near-miss,0.90,Confirmed,2026-12-06 12:34:09
+EVT-90981,Aisle 9,Forklift near-miss,0.34,False alarm,2026-12-05 10:40:52
+EVT-90982,Loading bay,Forklift near-miss,0.92,Confirmed,2026-12-07 00:26:10
+EVT-90983,Aisle 4,Blocked exit,0.79,Confirmed,2026-12-08 16:05:17
+EVT-90984,Dock 1,Person in vehicle lane,0.43,False alarm,2026-12-04 19:26:51
+EVT-90985,Aisle 9,Person in vehicle lane,0.50,False alarm,2026-12-07 19:45:45
+EVT-90986,Loading bay,Person in vehicle lane,0.46,False alarm,2026-12-07 10:24:11
+EVT-90987,Loading bay,Floor spill,0.96,Confirmed,2026-12-07 15:01:18
+EVT-90988,Dock 2,No hard hat or vest,0.46,False alarm,2026-12-04 17:25:31
+EVT-90989,Aisle 4,Person in vehicle lane,0.41,False alarm,2026-12-07 01:35:33
+EVT-90990,Aisle 4,Blocked exit,0.55,False alarm,2026-12-05 17:29:46
+EVT-90991,Yard gate,Forklift near-miss,0.31,False alarm,2026-12-08 05:24:03
+EVT-90992,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-09 02:06:02
+EVT-90993,Dock 2,Forklift near-miss,0.82,False alarm,2026-12-10 21:10:35
+EVT-90994,Pack line,Blocked exit,0.30,False alarm,2026-12-04 03:13:39
+EVT-90995,Aisle 4,Person in vehicle lane,0.60,False alarm,2026-12-06 16:07:13
+EVT-90996,Aisle 4,Person in vehicle lane,0.32,False alarm,2026-12-04 21:19:29
+EVT-90997,Dock 1,Person in vehicle lane,0.79,,2026-12-08 13:11:02
+EVT-90998,Aisle 9,No hard hat or vest,0.84,Confirmed,2026-12-07 21:59:06
+EVT-90999,Pack line,Person in vehicle lane,0.73,Confirmed,2026-12-05 18:25:55
+EVT-91000,Aisle 9,Floor spill,0.59,False alarm,2026-12-04 11:18:29
+EVT-91001,Yard gate,No hard hat or vest,0.50,False alarm,2026-12-05 05:47:02
+EVT-91002,Dock 1,Blocked exit,0.38,False alarm,2026-12-08 15:02:50
+EVT-91003,Loading bay,Person in vehicle lane,0.52,,2026-12-05 19:42:28
+EVT-91004,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-10 14:01:20
+EVT-91005,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-09 08:44:36
+EVT-91006,Pack line,Forklift near-miss,0.55,False alarm,2026-12-06 20:32:37
+EVT-91007,Yard gate,Forklift near-miss,0.57,Confirmed,2026-12-10 02:46:50
+EVT-91008,Aisle 9,Forklift near-miss,0.86,Confirmed,2026-12-10 05:37:49
+EVT-91009,Yard gate,Person in vehicle lane,0.49,False alarm,2026-12-09 01:30:58
+EVT-91010,Pack line,Forklift near-miss,0.67,False alarm,2026-12-10 23:12:56
+EVT-91011,Aisle 4,Person in vehicle lane,0.59,False alarm,2026-12-05 11:47:59
+EVT-91012,Yard gate,Floor spill,0.99,Confirmed,2026-12-09 00:15:30
+EVT-91013,Aisle 4,Person in vehicle lane,0.31,False alarm,2026-12-06 00:53:03
+EVT-91014,Loading bay,Person in vehicle lane,0.54,False alarm,2026-12-09 20:12:42
+EVT-91015,Aisle 9,Person in vehicle lane,0.65,False alarm,2026-12-06 15:02:54
+EVT-91016,Dock 1,Forklift near-miss,0.58,,2026-12-09 06:34:18
+EVT-91017,Loading bay,Forklift near-miss,0.49,False alarm,2026-12-06 02:09:38
+EVT-91018,Aisle 9,Forklift near-miss,0.31,False alarm,2026-12-09 12:47:16
+EVT-91019,Yard gate,Person in vehicle lane,0.53,False alarm,2026-12-10 00:31:43
+EVT-91020,Pack line,Blocked exit,0.30,False alarm,2026-12-06 02:18:31
+EVT-91021,Dock 1,Forklift near-miss,0.55,Confirmed,2026-12-09 06:29:45
+EVT-91022,Dock 1,Person in vehicle lane,0.79,Confirmed,2026-12-04 20:28:37
+EVT-91023,Yard gate,Person in vehicle lane,0.30,False alarm,2026-12-04 17:59:25
+EVT-91024,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 12:13:35
+EVT-91025,Pack line,Forklift near-miss,0.43,False alarm,2026-12-08 20:07:49
+EVT-91026,Dock 2,Forklift near-miss,0.83,False alarm,2026-12-09 22:22:03
+EVT-91027,Aisle 4,Blocked exit,0.34,False alarm,2026-12-08 15:58:41
+EVT-91028,Aisle 9,Person in vehicle lane,0.38,False alarm,2026-12-05 16:46:11
+EVT-91029,Aisle 9,Person in vehicle lane,0.50,Confirmed,2026-12-06 01:39:51
+EVT-91030,Yard gate,Person in vehicle lane,0.35,,2026-12-10 20:42:56
+EVT-91031,Aisle 9,Person in vehicle lane,0.41,False alarm,2026-12-07 12:43:32
+EVT-91032,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-05 09:21:14
+EVT-91033,Pack line,Floor spill,0.83,False alarm,2026-12-04 22:30:47
+EVT-91034,Dock 2,Forklift near-miss,0.71,,2026-12-10 03:27:43
+EVT-91035,Aisle 9,Forklift near-miss,0.58,Confirmed,2026-12-07 23:25:24
+EVT-91036,Aisle 4,Person in vehicle lane,0.51,Confirmed,2026-12-04 18:46:14
+EVT-91037,Yard gate,Blocked exit,0.32,False alarm,2026-12-07 07:31:40
+EVT-91038,Dock 1,Floor spill,0.52,False alarm,2026-12-08 02:46:42
+EVT-91039,Loading bay,Floor spill,0.88,False alarm,2026-12-07 21:23:16
+EVT-91040,Pack line,Forklift near-miss,0.44,False alarm,2026-12-09 21:47:46
+EVT-91041,Aisle 9,Blocked exit,0.59,,2026-12-07 13:50:54
+EVT-91042,Loading bay,No hard hat or vest,0.68,False alarm,2026-12-06 20:20:41
+EVT-91043,Dock 1,Person in vehicle lane,0.30,False alarm,2026-12-04 13:51:32
+EVT-91044,Pack line,Forklift near-miss,0.61,False alarm,2026-12-09 02:52:23
+EVT-91045,Dock 1,Person in vehicle lane,0.32,,2026-12-09 20:17:16
+EVT-91046,Dock 2,No hard hat or vest,0.77,False alarm,2026-12-07 22:56:45
+EVT-91047,Aisle 9,No hard hat or vest,0.53,False alarm,2026-12-08 18:12:57
+EVT-91048,Aisle 4,Floor spill,0.82,False alarm,2026-12-08 16:35:58
+EVT-91049,Pack line,Forklift near-miss,0.41,False alarm,2026-12-05 10:50:22
+EVT-91050,Aisle 4,Blocked exit,0.81,Confirmed,2026-12-10 05:44:42
+EVT-91051,Yard gate,Person in vehicle lane,0.83,Confirmed,2026-12-07 17:47:44
+EVT-91052,Yard gate,Forklift near-miss,0.50,False alarm,2026-12-10 23:16:59
+EVT-91053,Dock 1,Forklift near-miss,0.31,False alarm,2026-12-06 00:15:28
+EVT-91054,Yard gate,Person in vehicle lane,0.55,False alarm,2026-12-08 02:39:40
+EVT-91055,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-08 13:57:38
+EVT-91056,Pack line,Forklift near-miss,0.84,Confirmed,2026-12-08 08:27:40
+EVT-91057,Pack line,Blocked exit,0.30,False alarm,2026-12-07 10:37:53
+EVT-91058,Aisle 4,No hard hat or vest,0.71,,2026-12-07 08:23:31
+EVT-91059,Aisle 4,Person in vehicle lane,0.53,False alarm,2026-12-04 08:49:06
+EVT-91060,Loading bay,Person in vehicle lane,0.30,,2026-12-10 02:23:49
+EVT-91061,Aisle 4,No hard hat or vest,0.78,Confirmed,2026-12-06 14:43:47
+EVT-91062,Loading bay,No hard hat or vest,0.76,False alarm,2026-12-08 18:17:19
+EVT-91063,Aisle 4,Forklift near-miss,0.92,Confirmed,2026-12-06 23:58:36
+EVT-91064,Pack line,Floor spill,0.89,False alarm,2026-12-08 10:38:13
+EVT-91065,Dock 2,Forklift near-miss,0.71,,2026-12-04 09:53:31
+EVT-91066,Loading bay,Person in vehicle lane,0.78,Confirmed,2026-12-04 11:50:32
+EVT-91067,Dock 1,No hard hat or vest,0.77,Confirmed,2026-12-07 05:48:06
+EVT-91068,Loading bay,No hard hat or vest,0.98,Confirmed,2026-12-08 18:42:46
+EVT-91069,Dock 2,Forklift near-miss,0.74,False alarm,2026-12-05 02:34:05
+EVT-91070,Dock 2,Person in vehicle lane,0.65,Confirmed,2026-12-08 00:33:46
+EVT-91071,Aisle 9,Forklift near-miss,0.64,Confirmed,2026-12-09 13:12:08
+EVT-91072,Loading bay,Person in vehicle lane,0.34,False alarm,2026-12-08 02:44:18
+EVT-91073,Pack line,No hard hat or vest,0.58,False alarm,2026-12-06 03:05:40
+EVT-91074,Loading bay,Person in vehicle lane,0.68,Confirmed,2026-12-05 18:34:45
+EVT-91075,Dock 2,Floor spill,0.99,Confirmed,2026-12-09 07:02:19
+EVT-91076,Pack line,Floor spill,0.85,False alarm,2026-12-09 23:42:44
+EVT-91077,Dock 1,Person in vehicle lane,0.64,Confirmed,2026-12-05 04:40:09
+EVT-91078,Aisle 4,No hard hat or vest,0.76,Confirmed,2026-12-07 14:06:51
+EVT-91079,Aisle 9,No hard hat or vest,0.86,Confirmed,2026-12-10 08:33:57
+EVT-91080,Aisle 9,Person in vehicle lane,0.43,False alarm,2026-12-09 13:27:49
+EVT-91081,Aisle 9,Forklift near-miss,0.49,False alarm,2026-12-09 08:04:28
+EVT-91082,Yard gate,Floor spill,0.80,Confirmed,2026-12-06 01:54:20
+EVT-91083,Loading bay,Person in vehicle lane,0.52,Confirmed,2026-12-04 23:32:32
+EVT-91084,Yard gate,Floor spill,0.65,False alarm,2026-12-09 02:37:33
+EVT-91085,Aisle 4,Person in vehicle lane,0.30,False alarm,2026-12-07 21:06:27
+EVT-91086,Yard gate,Person in vehicle lane,0.53,Confirmed,2026-12-07 03:09:44
+EVT-91087,Aisle 9,Person in vehicle lane,0.51,,2026-12-10 06:02:47
+EVT-91088,Aisle 4,Floor spill,0.90,False alarm,2026-12-04 23:00:16
+EVT-91089,Loading bay,Blocked exit,0.54,False alarm,2026-12-04 23:36:57
+EVT-91090,Loading bay,Forklift near-miss,0.91,Confirmed,2026-12-09 12:34:12
+EVT-91091,Dock 1,Forklift near-miss,0.36,False alarm,2026-12-04 19:47:27
+EVT-91092,Aisle 9,Forklift near-miss,0.60,Confirmed,2026-12-10 00:22:27
+EVT-91093,Aisle 9,Person in vehicle lane,0.61,Confirmed,2026-12-05 05:19:45
+EVT-91094,Pack line,Forklift near-miss,0.56,Confirmed,2026-12-05 05:25:30
+EVT-91095,Dock 2,Forklift near-miss,0.81,,2026-12-04 12:50:03
+EVT-91096,Dock 2,Person in vehicle lane,0.36,False alarm,2026-12-09 10:42:41
+EVT-91097,Dock 2,Person in vehicle lane,0.62,False alarm,2026-12-08 22:12:33
+EVT-91098,Yard gate,Floor spill,0.94,Confirmed,2026-12-04 17:12:06
+EVT-91099,Dock 2,Forklift near-miss,0.89,False alarm,2026-12-05 13:52:08
+EVT-91100,Aisle 4,No hard hat or vest,0.81,False alarm,2026-12-04 20:07:59
+EVT-91101,Dock 2,Person in vehicle lane,0.81,Confirmed,2026-12-09 08:01:39
+EVT-91102,Loading bay,Person in vehicle lane,0.63,Confirmed,2026-12-10 10:19:23
+EVT-91103,Dock 2,Person in vehicle lane,0.62,Confirmed,2026-12-06 06:50:55
+EVT-91104,Dock 2,Blocked exit,0.30,False alarm,2026-12-09 07:49:58
+EVT-91105,Dock 2,No hard hat or vest,0.94,,2026-12-06 17:38:02
+EVT-91106,Yard gate,Person in vehicle lane,0.48,False alarm,2026-12-10 15:59:40
+EVT-91107,Yard gate,Person in vehicle lane,0.80,Confirmed,2026-12-07 00:39:00
+EVT-91108,Dock 2,No hard hat or vest,0.69,False alarm,2026-12-04 22:37:10
+EVT-91109,Yard gate,Forklift near-miss,0.70,False alarm,2026-12-08 15:16:32
+EVT-91110,Yard gate,No hard hat or vest,0.97,Confirmed,2026-12-04 21:59:31
+EVT-91111,Aisle 4,Forklift near-miss,0.76,Confirmed,2026-12-07 15:27:38
+EVT-91112,Yard gate,Forklift near-miss,0.68,False alarm,2026-12-09 05:18:06
+EVT-91113,Aisle 9,Forklift near-miss,0.87,Confirmed,2026-12-04 12:21:58
+EVT-91114,Yard gate,Forklift near-miss,0.84,Confirmed,2026-12-05 07:54:59
+EVT-91115,Aisle 9,Person in vehicle lane,0.78,Confirmed,2026-12-05 10:21:36
+EVT-91116,Dock 1,Person in vehicle lane,0.63,False alarm,2026-12-10 08:21:41
+EVT-91117,Pack line,Forklift near-miss,0.71,Confirmed,2026-12-04 23:36:11
+EVT-91118,Pack line,Blocked exit,0.56,False alarm,2026-12-08 12:11:36
+EVT-91119,Loading bay,Floor spill,0.53,,2026-12-08 00:59:06
+EVT-91120,Dock 2,Forklift near-miss,0.61,False alarm,2026-12-04 09:06:25
+EVT-91121,Yard gate,No hard hat or vest,0.82,Confirmed,2026-12-08 17:36:24
+EVT-91122,Loading bay,Floor spill,0.74,False alarm,2026-12-05 16:54:34
+EVT-91123,Dock 1,Blocked exit,0.46,False alarm,2026-12-06 13:41:38
+EVT-91124,Dock 2,Person in vehicle lane,0.39,False alarm,2026-12-10 14:16:00
+EVT-91125,Yard gate,Person in vehicle lane,0.39,False alarm,2026-12-06 11:07:14
+EVT-91126,Loading bay,Blocked exit,0.57,False alarm,2026-12-06 17:59:02
+EVT-91127,Aisle 4,Person in vehicle lane,0.62,False alarm,2026-12-07 03:31:19
+EVT-91128,Yard gate,Floor spill,0.99,Confirmed,2026-12-07 15:01:13
+EVT-91129,Loading bay,Person in vehicle lane,0.57,False alarm,2026-12-07 08:57:01
+EVT-91130,Yard gate,Forklift near-miss,0.36,False alarm,2026-12-05 13:20:09
+EVT-91131,Pack line,Floor spill,0.85,False alarm,2026-12-10 18:41:58
+EVT-91132,Yard gate,Person in vehicle lane,0.67,Confirmed,2026-12-09 07:02:45
+EVT-91133,Dock 2,Person in vehicle lane,0.49,False alarm,2026-12-07 17:16:05
+EVT-91134,Aisle 9,Person in vehicle lane,0.39,False alarm,2026-12-05 20:45:39
+EVT-91135,Pack line,No hard hat or vest,0.84,False alarm,2026-12-09 05:04:01
+EVT-91136,Dock 1,Forklift near-miss,0.30,False alarm,2026-12-09 21:42:11
+EVT-91137,Loading bay,Person in vehicle lane,0.64,Confirmed,2026-12-08 17:02:08
+EVT-91138,Yard gate,Person in vehicle lane,0.52,False alarm,2026-12-10 12:29:09
+EVT-91139,Dock 2,Forklift near-miss,0.82,Confirmed,2026-12-05 04:09:54
+EVT-91140,Yard gate,Forklift near-miss,0.59,False alarm,2026-12-06 03:07:35
+EVT-91141,Aisle 4,Person in vehicle lane,0.35,False alarm,2026-12-08 09:15:07
+EVT-91142,Pack line,Forklift near-miss,0.30,False alarm,2026-12-10 07:51:56
+EVT-91143,Aisle 9,Blocked exit,0.60,False alarm,2026-12-05 08:05:41
+EVT-91144,Loading bay,Blocked exit,0.76,Confirmed,2026-12-05 06:22:58
+EVT-91145,Dock 2,Forklift near-miss,0.74,False alarm,2026-12-04 23:27:52
+EVT-91146,Dock 1,Person in vehicle lane,0.51,Confirmed,2026-12-06 21:03:54
+EVT-91147,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-07 05:39:08
+EVT-91148,Aisle 9,Person in vehicle lane,0.47,False alarm,2026-12-05 07:52:39
+EVT-91149,Dock 1,Forklift near-miss,0.73,Confirmed,2026-12-10 13:36:33
+EVT-91150,Aisle 9,Person in vehicle lane,0.46,False alarm,2026-12-07 13:53:11
+EVT-91151,Loading bay,Blocked exit,0.30,False alarm,2026-12-10 20:06:28
+EVT-91152,Aisle 4,Blocked exit,0.68,Confirmed,2026-12-09 12:05:09
+EVT-91153,Dock 1,No hard hat or vest,0.99,Confirmed,2026-12-04 11:59:15
+EVT-91154,Loading bay,Person in vehicle lane,0.39,,2026-12-09 10:51:14
+EVT-91155,Loading bay,Forklift near-miss,0.49,False alarm,2026-12-09 03:06:25
+EVT-91156,Dock 1,Person in vehicle lane,0.82,Confirmed,2026-12-06 11:40:42
+EVT-91157,Aisle 9,Person in vehicle lane,0.88,Confirmed,2026-12-05 20:01:32
+EVT-91158,Aisle 4,Person in vehicle lane,0.36,False alarm,2026-12-10 08:35:09
+EVT-91159,Pack line,Forklift near-miss,0.61,False alarm,2026-12-07 13:17:20
+EVT-91160,Pack line,Forklift near-miss,0.65,Confirmed,2026-12-07 03:20:37
+EVT-91161,Aisle 4,Floor spill,0.57,False alarm,2026-12-08 13:24:35
+EVT-91162,Pack line,Person in vehicle lane,0.43,,2026-12-09 02:03:22
+EVT-91163,Aisle 9,Forklift near-miss,0.94,Confirmed,2026-12-08 15:33:43
+EVT-91164,Loading bay,Floor spill,0.99,Confirmed,2026-12-10 11:47:20
+EVT-91165,Yard gate,Floor spill,0.99,Confirmed,2026-12-08 16:00:39
+EVT-91166,Dock 2,Person in vehicle lane,0.62,False alarm,2026-12-10 07:09:54
+EVT-91167,Loading bay,Forklift near-miss,0.67,False alarm,2026-12-06 11:44:24
+EVT-91168,Pack line,Person in vehicle lane,0.72,,2026-12-09 23:39:12
+EVT-91169,Aisle 9,Forklift near-miss,0.92,Confirmed,2026-12-06 09:03:37
+EVT-91170,Aisle 4,Forklift near-miss,0.64,,2026-12-08 12:26:05
+EVT-91171,Yard gate,Forklift near-miss,0.54,False alarm,2026-12-05 13:42:10
+EVT-91172,Loading bay,Forklift near-miss,0.67,False alarm,2026-12-08 12:06:56
+EVT-91173,Aisle 9,Blocked exit,0.31,False alarm,2026-12-09 18:20:56
+EVT-91174,Aisle 9,No hard hat or vest,0.90,Confirmed,2026-12-06 15:31:22
+EVT-91175,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-06 17:56:49
+EVT-91176,Aisle 4,Person in vehicle lane,0.60,False alarm,2026-12-06 10:32:20
+EVT-91177,Aisle 9,Person in vehicle lane,0.66,Confirmed,2026-12-09 21:39:38
+EVT-91178,Dock 1,No hard hat or vest,0.99,,2026-12-07 17:40:58
+EVT-91179,Dock 1,Person in vehicle lane,0.87,Confirmed,2026-12-04 19:26:11
+EVT-91180,Dock 2,Person in vehicle lane,0.59,False alarm,2026-12-04 10:46:02
+EVT-91181,Pack line,Floor spill,0.64,False alarm,2026-12-10 15:27:31
+EVT-91182,Aisle 4,Forklift near-miss,0.62,False alarm,2026-12-09 13:19:17
+EVT-91183,Pack line,Forklift near-miss,0.91,Confirmed,2026-12-06 09:21:38
+EVT-91184,Aisle 9,Floor spill,0.77,False alarm,2026-12-10 02:35:42
+EVT-91185,Aisle 4,Blocked exit,0.30,False alarm,2026-12-10 16:04:47
+EVT-91186,Loading bay,Forklift near-miss,0.52,False alarm,2026-12-07 00:43:58
+EVT-91187,Dock 1,No hard hat or vest,0.99,Confirmed,2026-12-07 08:08:07
+EVT-91188,Aisle 4,Blocked exit,0.46,Confirmed,2026-12-08 01:02:13
+EVT-91189,Yard gate,Person in vehicle lane,0.40,False alarm,2026-12-08 05:46:54
+EVT-91190,Aisle 4,No hard hat or vest,0.99,,2026-12-06 23:12:25
+EVT-91191,Aisle 9,Person in vehicle lane,0.30,False alarm,2026-12-08 18:51:28
+EVT-91192,Aisle 9,Person in vehicle lane,0.63,False alarm,2026-12-06 12:18:23
+EVT-91193,Loading bay,Floor spill,0.86,Confirmed,2026-12-09 09:36:39
+EVT-91194,Aisle 4,Person in vehicle lane,0.64,False alarm,2026-12-06 03:19:19
+EVT-91195,Yard gate,Person in vehicle lane,0.34,False alarm,2026-12-08 10:06:23
+EVT-91196,Dock 2,Forklift near-miss,0.68,False alarm,2026-12-06 05:33:14
+EVT-91197,Loading bay,Forklift near-miss,0.67,False alarm,2026-12-07 19:04:01
+EVT-91198,Aisle 9,Person in vehicle lane,0.37,,2026-12-05 08:21:28
+EVT-91199,Aisle 9,Person in vehicle lane,0.90,Confirmed,2026-12-05 04:38:28
+EVT-91200,Aisle 4,Blocked exit,0.30,False alarm,2026-12-06 08:20:29
+EVT-91201,Yard gate,No hard hat or vest,0.72,Confirmed,2026-12-09 08:59:54
+EVT-91202,Yard gate,Forklift near-miss,0.51,False alarm,2026-12-06 15:03:09
+EVT-91203,Dock 2,Person in vehicle lane,0.38,False alarm,2026-12-09 19:35:10
+EVT-91204,Aisle 9,Person in vehicle lane,0.48,False alarm,2026-12-10 23:24:02
+EVT-91205,Aisle 4,Floor spill,0.99,Confirmed,2026-12-06 13:07:41
+EVT-91206,Dock 1,Forklift near-miss,0.50,False alarm,2026-12-10 03:27:53
+EVT-91207,Aisle 4,Person in vehicle lane,0.35,False alarm,2026-12-09 23:25:24
+EVT-91208,Aisle 9,Blocked exit,0.30,False alarm,2026-12-05 21:18:51
+EVT-91209,Dock 1,Person in vehicle lane,0.87,Confirmed,2026-12-04 13:16:11
+EVT-91210,Yard gate,Forklift near-miss,0.85,Confirmed,2026-12-05 06:19:10
+EVT-91211,Dock 1,Person in vehicle lane,0.62,False alarm,2026-12-09 23:46:03
+EVT-91212,Pack line,Person in vehicle lane,0.30,False alarm,2026-12-10 14:48:28
+EVT-91213,Dock 1,Person in vehicle lane,0.87,Confirmed,2026-12-08 18:03:17
+EVT-91214,Aisle 9,Person in vehicle lane,0.54,False alarm,2026-12-06 16:41:31
+EVT-91215,Dock 2,Floor spill,0.81,False alarm,2026-12-04 12:46:53
+EVT-91216,Pack line,Person in vehicle lane,0.77,Confirmed,2026-12-05 03:57:45
+EVT-91217,Dock 1,Person in vehicle lane,0.81,Confirmed,2026-12-04 15:51:10
+EVT-91218,Pack line,Forklift near-miss,0.88,Confirmed,2026-12-05 13:10:39
+EVT-91219,Dock 2,Forklift near-miss,0.81,False alarm,2026-12-07 10:53:08
+EVT-91220,Dock 2,Person in vehicle lane,0.30,False alarm,2026-12-04 18:24:28
+EVT-91221,Aisle 9,Forklift near-miss,0.62,False alarm,2026-12-08 10:22:57
+EVT-91222,Aisle 9,Person in vehicle lane,0.70,Confirmed,2026-12-05 13:14:31
+EVT-91223,Pack line,Floor spill,0.83,False alarm,2026-12-05 07:28:16
+EVT-91224,Aisle 4,Person in vehicle lane,0.90,Confirmed,2026-12-09 18:15:57
+EVT-91225,Dock 1,Blocked exit,0.74,Confirmed,2026-12-05 16:35:50
+EVT-91226,Dock 2,Blocked exit,0.30,False alarm,2026-12-05 01:14:19
+EVT-91227,Aisle 4,Floor spill,0.56,False alarm,2026-12-06 12:15:36
+EVT-91228,Aisle 4,Forklift near-miss,0.50,False alarm,2026-12-05 12:41:37
+EVT-91229,Aisle 9,Person in vehicle lane,0.53,False alarm,2026-12-04 16:21:29
+EVT-91230,Dock 1,Forklift near-miss,0.54,False alarm,2026-12-10 00:17:21
+EVT-91231,Pack line,Blocked exit,0.30,,2026-12-07 15:08:30
+EVT-91232,Dock 2,Forklift near-miss,0.78,,2026-12-07 12:44:39
+EVT-91233,Aisle 9,Forklift near-miss,0.30,False alarm,2026-12-07 19:18:22
+EVT-91234,Yard gate,Person in vehicle lane,0.45,False alarm,2026-12-07 16:59:44
+EVT-91235,Aisle 9,Forklift near-miss,0.60,False alarm,2026-12-06 16:05:58
+EVT-91236,Aisle 9,Person in vehicle lane,0.76,Confirmed,2026-12-09 00:38:29
+EVT-91237,Yard gate,Forklift near-miss,0.61,False alarm,2026-12-04 17:03:57
+EVT-91238,Aisle 4,Person in vehicle lane,0.34,False alarm,2026-12-09 01:56:13
+EVT-91239,Pack line,Person in vehicle lane,0.65,False alarm,2026-12-08 07:47:59
+EVT-91240,Aisle 4,Blocked exit,0.30,False alarm,2026-12-09 07:28:43
+EVT-91241,Dock 2,Person in vehicle lane,0.41,False alarm,2026-12-09 02:39:48
+EVT-91242,Loading bay,No hard hat or vest,0.50,False alarm,2026-12-09 14:20:43
+EVT-91243,Aisle 9,Person in vehicle lane,0.51,False alarm,2026-12-06 02:40:25
+EVT-91244,Aisle 4,Forklift near-miss,0.64,False alarm,2026-12-07 13:03:36
+EVT-91245,Aisle 9,Person in vehicle lane,0.42,False alarm,2026-12-07 06:03:11
+EVT-91246,Dock 1,Person in vehicle lane,0.57,False alarm,2026-12-08 19:28:02
+EVT-91247,Aisle 4,Forklift near-miss,0.56,Confirmed,2026-12-04 18:38:11
+EVT-91248,Yard gate,Person in vehicle lane,0.89,Confirmed,2026-12-08 20:00:11
+EVT-91249,Aisle 4,Forklift near-miss,0.41,False alarm,2026-12-09 20:09:29
+EVT-91250,Yard gate,Blocked exit,0.47,False alarm,2026-12-09 14:06:56
+EVT-91251,Dock 1,Person in vehicle lane,0.41,False alarm,2026-12-07 03:47:36
+EVT-91252,Pack line,Person in vehicle lane,0.47,False alarm,2026-12-10 06:16:11
+EVT-91253,Pack line,Forklift near-miss,0.69,False alarm,2026-12-08 03:14:43
+EVT-91254,Loading bay,Forklift near-miss,0.83,,2026-12-05 16:30:49
+EVT-91255,Aisle 4,Blocked exit,0.39,False alarm,2026-12-07 22:56:41
+EVT-91256,Pack line,Person in vehicle lane,0.44,,2026-12-07 03:31:18
+EVT-91257,Yard gate,Forklift near-miss,0.56,False alarm,2026-12-07 17:12:54
+EVT-91258,Pack line,Blocked exit,0.31,False alarm,2026-12-09 13:21:49
+EVT-91259,Dock 2,No hard hat or vest,0.47,False alarm,2026-12-09 00:30:27
+EVT-91260,Pack line,Person in vehicle lane,0.65,False alarm,2026-12-05 22:16:07
+EVT-91261,Dock 2,Person in vehicle lane,0.60,Confirmed,2026-12-06 11:38:46
+EVT-91262,Pack line,Person in vehicle lane,0.59,Confirmed,2026-12-09 07:45:50
+EVT-91263,Dock 2,Forklift near-miss,0.60,False alarm,2026-12-07 18:38:33
+EVT-91264,Dock 2,Person in vehicle lane,0.57,False alarm,2026-12-08 19:33:03
+EVT-91265,Dock 2,Person in vehicle lane,0.44,False alarm,2026-12-07 05:50:20
+EVT-91266,Dock 1,Person in vehicle lane,0.34,False alarm,2026-12-04 11:05:04
+EVT-91267,Yard gate,Forklift near-miss,0.34,False alarm,2026-12-09 23:45:41
+EVT-91268,Dock 1,Forklift near-miss,0.78,Confirmed,2026-12-07 02:46:45
+EVT-91269,Aisle 4,Forklift near-miss,0.54,False alarm,2026-12-04 12:32:54
+EVT-91270,Dock 2,Forklift near-miss,0.84,False alarm,2026-12-06 18:38:46
+EVT-91271,Aisle 4,Person in vehicle lane,0.84,Confirmed,2026-12-10 10:43:07
+EVT-91272,Aisle 4,Person in vehicle lane,0.57,False alarm,2026-12-08 16:04:24
+EVT-91273,Pack line,Forklift near-miss,0.75,Confirmed,2026-12-09 02:31:04
+EVT-91274,Dock 1,Forklift near-miss,0.33,False alarm,2026-12-07 06:03:36
+EVT-91275,Aisle 4,Person in vehicle lane,0.89,Confirmed,2026-12-09 19:21:33
+EVT-91276,Dock 1,Person in vehicle lane,0.37,False alarm,2026-12-09 07:48:22
+EVT-91277,Aisle 4,Person in vehicle lane,0.65,Confirmed,2026-12-06 12:50:26
+EVT-91278,Dock 2,Forklift near-miss,0.64,False alarm,2026-12-08 00:59:40
+EVT-91279,Yard gate,Forklift near-miss,0.52,False alarm,2026-12-09 16:54:07
+EVT-91280,Dock 2,Person in vehicle lane,0.49,False alarm,2026-12-08 09:10:27
+EVT-91281,Loading bay,Person in vehicle lane,0.51,False alarm,2026-12-05 20:58:59
+EVT-91282,Pack line,Person in vehicle lane,0.45,False alarm,2026-12-07 22:13:41
+EVT-91283,Aisle 4,Blocked exit,0.30,,2026-12-10 22:12:56
+EVT-91284,Pack line,No hard hat or vest,0.75,Confirmed,2026-12-07 08:10:42
+EVT-91285,Yard gate,Person in vehicle lane,0.56,False alarm,2026-12-06 09:33:44
+EVT-91286,Yard gate,Person in vehicle lane,0.41,False alarm,2026-12-06 07:51:52
+EVT-91287,Aisle 9,Floor spill,0.61,False alarm,2026-12-06 02:44:04
+EVT-91288,Dock 2,Forklift near-miss,0.86,False alarm,2026-12-08 00:54:03
+EVT-91289,Dock 1,No hard hat or vest,0.99,Confirmed,2026-12-10 16:37:18
+EVT-91290,Aisle 9,Forklift near-miss,0.60,Confirmed,2026-12-09 13:34:44
+EVT-91291,Dock 1,Person in vehicle lane,0.58,False alarm,2026-12-09 15:45:54
+EVT-91292,Dock 1,Forklift near-miss,0.49,False alarm,2026-12-10 13:03:26
+EVT-91293,Yard gate,Blocked exit,0.30,,2026-12-05 09:52:51
+EVT-91294,Pack line,Forklift near-miss,0.57,False alarm,2026-12-08 08:23:32
+EVT-91295,Pack line,Person in vehicle lane,0.59,False alarm,2026-12-08 22:56:46
+EVT-91296,Pack line,Floor spill,0.93,Confirmed,2026-12-08 22:09:32
+EVT-91297,Dock 1,No hard hat or vest,0.82,Confirmed,2026-12-08 21:21:58
+EVT-91298,Loading bay,Floor spill,0.75,False alarm,2026-12-07 16:20:05
+EVT-91299,Loading bay,Person in vehicle lane,0.30,False alarm,2026-12-05 06:15:28
+EVT-91300,Yard gate,Person in vehicle lane,0.48,False alarm,2026-12-09 14:30:13
+EVT-91301,Dock 1,No hard hat or vest,0.69,False alarm,2026-12-04 15:38:07
+EVT-91302,Aisle 9,No hard hat or vest,0.55,False alarm,2026-12-06 09:54:09
+EVT-91303,Yard gate,No hard hat or vest,0.70,Confirmed,2026-12-06 14:39:59
+EVT-91304,Yard gate,Forklift near-miss,0.44,,2026-12-08 11:41:25
+EVT-91305,Aisle 4,Person in vehicle lane,0.79,Confirmed,2026-12-05 04:16:40
+EVT-91306,Loading bay,Person in vehicle lane,0.41,False alarm,2026-12-07 12:04:16
+EVT-91307,Aisle 9,Forklift near-miss,0.43,False alarm,2026-12-04 00:48:05
+EVT-91308,Dock 2,No hard hat or vest,0.99,Confirmed,2026-12-04 14:57:05
+EVT-91309,Pack line,Floor spill,0.73,,2026-12-08 19:43:46
+EVT-91310,Aisle 4,Forklift near-miss,0.66,,2026-12-09 17:03:44
+EVT-91311,Aisle 9,Blocked exit,0.30,False alarm,2026-12-04 16:48:39
+EVT-91312,Dock 2,Forklift near-miss,0.81,False alarm,2026-12-10 16:43:26
+EVT-91313,Pack line,Floor spill,0.50,False alarm,2026-12-04 23:53:01
+EVT-91314,Aisle 4,Forklift near-miss,0.48,,2026-12-04 09:54:04
+EVT-91315,Aisle 4,Forklift near-miss,0.81,,2026-12-04 05:24:47
+EVT-91316,Aisle 4,Person in vehicle lane,0.79,Confirmed,2026-12-06 11:51:36
+EVT-91317,Loading bay,Person in vehicle lane,0.65,False alarm,2026-12-06 12:05:51
+EVT-91318,Aisle 9,Forklift near-miss,0.50,False alarm,2026-12-09 17:24:02
+EVT-91319,Loading bay,Person in vehicle lane,0.52,False alarm,2026-12-09 12:08:05
+EVT-91320,Loading bay,Forklift near-miss,0.42,False alarm,2026-12-10 09:32:15
+EVT-91321,Dock 1,No hard hat or vest,0.49,False alarm,2026-12-04 05:54:41
+EVT-91322,Dock 2,Person in vehicle lane,0.67,Confirmed,2026-12-07 16:54:43
+EVT-91323,Dock 2,Forklift near-miss,0.72,False alarm,2026-12-09 00:02:41
+EVT-91324,Aisle 9,Person in vehicle lane,0.73,Confirmed,2026-12-08 14:31:55
+EVT-91325,Yard gate,Person in vehicle lane,0.55,False alarm,2026-12-10 11:26:31
+EVT-91326,Aisle 4,Person in vehicle lane,0.33,False alarm,2026-12-10 04:16:11
+EVT-91327,Pack line,Blocked exit,0.43,False alarm,2026-12-09 14:08:12
+EVT-91328,Dock 2,Floor spill,0.99,Confirmed,2026-12-08 06:29:11
+EVT-91329,Aisle 4,Person in vehicle lane,0.59,False alarm,2026-12-10 04:59:55
+EVT-91330,Aisle 9,Person in vehicle lane,0.60,False alarm,2026-12-05 07:11:49
+EVT-91331,Yard gate,Blocked exit,0.43,False alarm,2026-12-04 19:23:29
+EVT-91332,Loading bay,No hard hat or vest,0.82,Confirmed,2026-12-04 10:12:48
+EVT-91333,Aisle 4,Forklift near-miss,0.48,False alarm,2026-12-06 17:06:51
+EVT-91334,Aisle 9,Forklift near-miss,0.65,False alarm,2026-12-04 03:30:44
+EVT-91335,Aisle 4,Forklift near-miss,0.76,Confirmed,2026-12-09 14:29:35
+EVT-91336,Dock 2,Person in vehicle lane,0.58,False alarm,2026-12-06 10:19:31
+EVT-91337,Dock 2,Forklift near-miss,0.83,False alarm,2026-12-05 06:09:54
+EVT-91338,Loading bay,Forklift near-miss,0.87,Confirmed,2026-12-09 06:40:33
+EVT-91339,Loading bay,Person in vehicle lane,0.50,False alarm,2026-12-07 00:52:31
+EVT-91340,Pack line,Blocked exit,0.53,False alarm,2026-12-09 13:04:11
+EVT-91341,Loading bay,Blocked exit,0.51,False alarm,2026-12-10 06:56:23
+EVT-91342,Yard gate,Person in vehicle lane,0.35,,2026-12-08 17:02:28
+EVT-91343,Yard gate,Person in vehicle lane,0.50,False alarm,2026-12-04 07:13:12
+EVT-91344,Dock 2,Forklift near-miss,0.73,False alarm,2026-12-09 12:57:00
+EVT-91345,Dock 1,No hard hat or vest,0.80,Confirmed,2026-12-05 09:38:02
+EVT-91346,Pack line,Forklift near-miss,0.84,Confirmed,2026-12-07 05:55:59
+EVT-91347,Loading bay,Person in vehicle lane,0.31,False alarm,2026-12-10 01:29:35
+EVT-91348,Aisle 9,Blocked exit,0.52,False alarm,2026-12-06 01:45:19
+EVT-91349,Dock 2,Person in vehicle lane,0.40,False alarm,2026-12-09 16:13:02
+EVT-91350,Aisle 4,Blocked exit,0.32,False alarm,2026-12-09 03:09:02
+EVT-91351,Aisle 4,Floor spill,0.63,False alarm,2026-12-06 05:14:00
+EVT-91352,Dock 1,Forklift near-miss,0.46,False alarm,2026-12-09 07:40:20
+EVT-91353,Pack line,Forklift near-miss,0.34,False alarm,2026-12-10 09:07:58
+EVT-91354,Yard gate,No hard hat or vest,0.77,False alarm,2026-12-06 20:43:13
+EVT-91355,Pack line,Floor spill,0.89,Confirmed,2026-12-07 23:01:41
+EVT-91356,Aisle 4,No hard hat or vest,0.78,,2026-12-09 18:10:45
+EVT-91357,Loading bay,No hard hat or vest,0.79,Confirmed,2026-12-09 21:42:57
+EVT-91358,Aisle 4,Floor spill,0.86,Confirmed,2026-12-07 21:00:06
+EVT-91359,Loading bay,No hard hat or vest,0.95,Confirmed,2026-12-04 00:35:04
+EVT-91360,Dock 2,No hard hat or vest,0.82,Confirmed,2026-12-09 04:11:32
+EVT-91361,Dock 1,Person in vehicle lane,0.85,Confirmed,2026-12-06 08:01:51
+EVT-91362,Aisle 9,Floor spill,0.95,Confirmed,2026-12-10 10:11:01
+EVT-91363,Aisle 9,Person in vehicle lane,0.58,False alarm,2026-12-05 12:24:37
+EVT-91364,Yard gate,Person in vehicle lane,0.75,,2026-12-08 16:10:19
+EVT-91365,Dock 2,Person in vehicle lane,0.57,,2026-12-08 13:40:54
+EVT-91366,Pack line,Person in vehicle lane,0.31,False alarm,2026-12-10 11:49:13
+EVT-91367,Dock 1,No hard hat or vest,0.99,Confirmed,2026-12-10 08:33:36
+EVT-91368,Pack line,No hard hat or vest,0.99,Confirmed,2026-12-08 06:18:22
+EVT-91369,Dock 1,Blocked exit,0.56,False alarm,2026-12-05 19:01:04
+EVT-91370,Aisle 4,Forklift near-miss,0.33,False alarm,2026-12-05 11:15:56
+EVT-91371,Loading bay,Blocked exit,0.49,,2026-12-04 02:56:54
+EVT-91372,Dock 2,Person in vehicle lane,0.35,False alarm,2026-12-08 06:26:30
+EVT-91373,Dock 2,Person in vehicle lane,0.41,,2026-12-05 00:01:42
+EVT-91374,Dock 1,Person in vehicle lane,0.37,False alarm,2026-12-07 23:13:31
+EVT-91375,Loading bay,Forklift near-miss,0.34,False alarm,2026-12-08 05:59:11
+EVT-91376,Dock 1,Forklift near-miss,0.53,False alarm,2026-12-09 19:41:15
+EVT-91377,Aisle 9,Floor spill,0.75,False alarm,2026-12-10 18:49:39
+EVT-91378,Aisle 9,Person in vehicle lane,0.61,False alarm,2026-12-09 00:47:45
+EVT-91379,Aisle 4,Person in vehicle lane,0.33,False alarm,2026-12-04 10:21:27
+EVT-91380,Dock 1,Person in vehicle lane,0.59,False alarm,2026-12-05 21:46:05
+EVT-91381,Dock 2,Person in vehicle lane,0.77,Confirmed,2026-12-05 20:21:35
+EVT-91382,Dock 2,Floor spill,0.70,False alarm,2026-12-08 00:38:32
+EVT-91383,Aisle 4,Blocked exit,0.59,False alarm,2026-12-04 01:00:24
+EVT-91384,Aisle 9,Person in vehicle lane,0.58,Confirmed,2026-12-09 15:53:30
+EVT-91385,Aisle 4,Forklift near-miss,0.72,,2026-12-04 22:52:26
+EVT-91386,Pack line,Blocked exit,0.68,Confirmed,2026-12-10 00:41:02
+EVT-91387,Loading bay,Person in vehicle lane,0.70,Confirmed,2026-12-10 03:36:45
+EVT-91388,Loading bay,No hard hat or vest,0.56,,2026-12-07 15:58:20
+EVT-91389,Dock 2,Person in vehicle lane,0.45,False alarm,2026-12-04 07:58:25
+EVT-91390,Dock 2,Floor spill,0.67,False alarm,2026-12-06 19:52:54
+EVT-91391,Pack line,Person in vehicle lane,0.75,Confirmed,2026-12-09 17:32:39
+EVT-91392,Dock 2,Floor spill,0.78,,2026-12-07 12:42:19
+EVT-91393,Dock 1,Person in vehicle lane,0.63,False alarm,2026-12-09 11:12:45
+EVT-91394,Dock 2,Forklift near-miss,0.66,,2026-12-05 13:56:56
+EVT-91395,Loading bay,No hard hat or vest,0.45,False alarm,2026-12-06 04:11:20
+EVT-91396,Pack line,Person in vehicle lane,0.58,Confirmed,2026-12-07 06:58:40
+EVT-91397,Loading bay,Blocked exit,0.30,False alarm,2026-12-10 14:12:15
+EVT-91398,Aisle 4,Person in vehicle lane,0.52,False alarm,2026-12-07 15:47:07
+EVT-91399,Loading bay,Floor spill,0.87,Confirmed,2026-12-07 22:45:41
